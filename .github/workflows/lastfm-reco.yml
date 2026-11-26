@@ -1,0 +1,45 @@
+name: Recommandations Last.fm pour Soundiiz
+
+on:
+  schedule:
+    - cron: "17 4 * * *"   # chaque jour vers 4 h 17 UTC (l'heure réelle peut varier selon la charge de GitHub)
+  workflow_dispatch:        # bouton « Run workflow » dans l'onglet Actions
+
+permissions:
+  contents: write           # pour renvoyer docs/reco.json et state/history.json dans le dépôt
+
+concurrency:
+  group: lastfm-reco
+  cancel-in-progress: false
+
+jobs:
+  reco:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Générer docs/reco.json
+        env:
+          # Variables du dépôt (Settings → Secrets and variables → Actions → Variables).
+          # Vides = valeurs par défaut du script.
+          LASTFM_USER: ${{ vars.LASTFM_USER }}
+          RECO_TRACKS: ${{ vars.RECO_TRACKS }}
+          RECO_COOLDOWN_DAYS: ${{ vars.RECO_COOLDOWN_DAYS }}
+          RECO_PLAYLIST_TITLE: ${{ vars.RECO_PLAYLIST_TITLE }}
+          RECO_MAX_PER_ARTIST: ${{ vars.RECO_MAX_PER_ARTIST }}
+          RECO_MAX_FETCHES: ${{ vars.RECO_MAX_FETCHES }}
+          RECO_MIN_TRACKS: ${{ vars.RECO_MIN_TRACKS }}
+        run: python3 reco.py
+
+      - name: Publier
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898333+github-actions[bot]@users.noreply.github.com"
+          git add docs/reco.json state/history.json
+          if git diff --cached --quiet; then
+            echo "Rien de nouveau à publier."
+            exit 0
+          fi
+          git commit -m "Recommandations du $(date -u +%F)"
+          git push
