@@ -28,7 +28,8 @@ jobs:
           RECO_COOLDOWN_DAYS: ${{ vars.RECO_COOLDOWN_DAYS }}
           RECO_PLAYLIST_TITLE: ${{ vars.RECO_PLAYLIST_TITLE }}
           RECO_MAX_PER_ARTIST: ${{ vars.RECO_MAX_PER_ARTIST }}
-          RECO_MAX_FETCHES: ${{ vars.RECO_MAX_FETCHES }}
+          RECO_FETCHES: ${{ vars.RECO_FETCHES }}
+          RECO_STATIONS: ${{ vars.RECO_STATIONS }}
           RECO_MIN_TRACKS: ${{ vars.RECO_MIN_TRACKS }}
         run: python3 reco.py
 

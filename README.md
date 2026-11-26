@@ -6,8 +6,8 @@ Last.fm (recos perso)  →  GitHub Actions (reco.py, chaque matin)  →  docs/re
 
 Chaque matin, une tâche GitHub Actions :
 
-1. récupère tes recommandations personnalisées Last.fm, celles du lecteur web, qui alimentent aussi la Next 30 ;
-2. écarte les titres déjà proposés ces 30 derniers jours, et garde au maximum 2 titres par artiste ;
+1. récupère deux « stations » du lecteur web Last.fm : tes **recommandations** personnalisées et ce qu'écoutent tes **voisins**, des utilisateurs aux goûts proches des tiens ;
+2. les mélange en alternant un titre de chaque, et écarte les doublons et les titres déjà proposés ces 30 derniers jours ;
 3. écrit `docs/reco.json` au [format JSON de Soundiiz](https://support.soundiiz.com/hc/fr-fr/articles/360010906319-Synchroniser-une-playlist-depuis-un-lien-ou-un-fichier-JSON), que GitHub Pages publie à une adresse fixe.
 
 Soundiiz relit cette adresse chaque jour et met à jour ta playlist Qobuz.
@@ -62,16 +62,19 @@ Ajoute-les comme variables du dépôt, au même endroit que `LASTFM_USER` :
 
 | Variable | Défaut | Effet |
 |---|---|---|
-| `RECO_TRACKS` | 30 | Nombre de titres (200 maximum avec l'offre Free de Soundiiz) |
+| `RECO_STATIONS` | recommended,neighbours | Stations à mélanger. Autres possibles : `mix` (recos + ta bibliothèque), `library` (titres déjà écoutés) |
+| `RECO_FETCHES` | 1 | Appels par station, environ 26 titres chacun |
+| `RECO_TRACKS` | 200 | Nombre maximum de titres (200 = limite de l'offre Free de Soundiiz) |
 | `RECO_COOLDOWN_DAYS` | 30 | Jours avant qu'un titre déjà proposé puisse revenir |
+| `RECO_MAX_PER_ARTIST` | 0 | Titres maximum par artiste (0 = pas de limite) |
 | `RECO_PLAYLIST_TITLE` | Last.fm – Recommandations du jour | Nom de la playlist |
-| `RECO_MAX_PER_ARTIST` | 2 | Titres maximum par artiste |
-| `RECO_MAX_FETCHES` | 6 | Appels maximum à Last.fm (environ 26 titres par appel) |
 | `RECO_MIN_TRACKS` | 5 | En dessous, le fichier n'est pas modifié |
+
+Avec les réglages par défaut, la playlist compte une cinquantaine de titres par jour, un peu moins une fois les doublons et les titres récents retirés.
 
 ## Bon à savoir
 
-- **Garde-fou :** si Last.fm renvoie moins de 5 titres (panne, changement de format), le fichier n'est pas modifié. Soundiiz garde alors la playlist de la veille au lieu de la vider, et GitHub t'envoie un mail d'échec.
+- **Garde-fou :** si une station ne répond pas, l'autre suffit. Si Last.fm renvoie moins de 5 titres en tout (panne, changement de format), le fichier n'est pas modifié. Soundiiz garde alors la playlist de la veille au lieu de la vider, et GitHub t'envoie un mail d'échec.
 - **Titres introuvables :** Last.fm ne fournit ni album ni ISRC, seulement l'artiste et le titre. Certains titres, comme des freestyles publiés uniquement sur YouTube, n'existent pas sur Qobuz. Soundiiz les ignore, et la playlist peut donc compter un peu moins de titres que prévu.
 - **Décalage d'un jour :** la tâche tourne vers 4 h UTC. Selon l'heure à laquelle Soundiiz se synchronise, la playlist Qobuz peut avoir les recos de la veille.
 - **Fragilité :** l'adresse Last.fm utilisée n'est pas documentée et peut changer ou disparaître. Le mail d'échec te préviendra.
@@ -82,4 +85,5 @@ Ajoute-les comme variables du dépôt, au même endroit que `LASTFM_USER` :
 ```bash
 LASTFM_USER=ton_pseudo python3 reco.py --dry-run   # affiche la sélection sans rien écrire
 python3 reco.py --user ton_pseudo --inspect        # montre la réponse brute de Last.fm
+python3 reco.py --user ton_pseudo --inspect --station neighbours
 ```
