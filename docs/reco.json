@@ -1,185 +1,275 @@
 {
   "title": "Last.fm – Recommandations du jour",
-  "description": "Recommandations Last.fm de dascolamenace, mises à jour le 26/11/2026",
+  "description": "Last.fm (recommandations + voisins) de dascolamenace, mis à jour le 27/11/2026",
   "tracklist": [
     {
-      "title": "Joga Bonito",
-      "artists": [
-        "AJ Tracey"
-      ]
-    },
-    {
-      "title": "Fresh Out The Bank (feat. Dave)",
-      "artists": [
-        "Meekz"
-      ]
-    },
-    {
-      "title": "Incredible Sauce (feat. Dave)",
-      "artists": [
-        "Giggs"
-      ]
-    },
-    {
-      "title": "YRF (feat. Fredo & Not3s)",
-      "artists": [
-        "GRM Daily"
-      ]
-    },
-    {
-      "title": "Tranquility",
-      "artists": [
-        "M Huncho"
-      ]
-    },
-    {
-      "title": "Warm",
-      "artists": [
-        "K-Trap"
-      ]
-    },
-    {
-      "title": "Daily Duppy (feat. GRM Daily)",
-      "artists": [
-        "Fredo"
-      ]
-    },
-    {
-      "title": "Overseas",
+      "title": "Shame On Me",
       "artists": [
         "D-Block Europe"
       ]
     },
     {
-      "title": "Greece",
+      "title": "Freak Of The Week",
       "artists": [
-        "Clavish"
+        "Krept & Konan"
       ]
     },
     {
-      "title": "Screw & Brew",
+      "title": "Horns In The Sun (feat. Mo-T, Brenden Praise & Mörda) [Thakzin Remix]",
       "artists": [
-        "MOSTACK"
+        "DJ Kent"
       ]
     },
     {
-      "title": "Outro",
+      "title": "CR",
       "artists": [
         "Nines"
       ]
     },
     {
-      "title": "Time Flies",
+      "title": "Time For Me",
       "artists": [
-        "Unknown T"
+        "Migos"
       ]
     },
     {
-      "title": "Sprinter",
+      "title": "Vossi Bop",
       "artists": [
-        "Dave"
+        "Stormzy"
       ]
     },
     {
-      "title": "Only You Freestyle",
+      "title": "The One That Got Away",
       "artists": [
-        "Headie One"
+        "Katy Perry"
       ]
     },
     {
-      "title": "Ain't It Different (feat. AJ Tracey & Stormzy)",
-      "artists": [
-        "Headie One"
-      ]
-    },
-    {
-      "title": "One More Chance Freestyle",
-      "artists": [
-        "Skrapz"
-      ]
-    },
-    {
-      "title": "M.E.N",
+      "title": "Beauty and the Beast",
       "artists": [
         "Bugzy Malone"
       ]
     },
     {
-      "title": "Goodums - A COLORS SHOW",
+      "title": "White Noise (feat. AlunaGeorge)",
       "artists": [
-        "Unknown T"
+        "Disclosure"
       ]
     },
     {
-      "title": "100mph Freestyle X2",
+      "title": "Sold Out Dates",
       "artists": [
         "Clavish"
       ]
     },
     {
-      "title": "UFO",
+      "title": "4:44",
       "artists": [
-        "D-Block Europe"
+        "Jaÿ-Z"
       ]
     },
     {
-      "title": "Raindance (feat. Tems)",
-      "artists": [
-        "Dave"
-      ]
-    },
-    {
-      "title": "Chief Rhys Freestyle",
-      "artists": [
-        "Digga D"
-      ]
-    },
-    {
-      "title": "Next Up - Part 1",
-      "artists": [
-        "Mixtape Madness"
-      ]
-    },
-    {
-      "title": "Calendar",
-      "artists": [
-        "Nines"
-      ]
-    },
-    {
-      "title": "Who Told You (feat. Drake)",
-      "artists": [
-        "J Hus"
-      ]
-    },
-    {
-      "title": "Chanaynay",
-      "artists": [
-        "wewantwraiths"
-      ]
-    },
-    {
-      "title": "Let It Ring",
-      "artists": [
-        "MOSTACK"
-      ]
-    },
-    {
-      "title": "Baby",
+      "title": "Talkin The Hardest",
       "artists": [
         "Giggs"
       ]
     },
     {
-      "title": "PARK CHINOIS",
+      "title": "Aston Martin Music",
       "artists": [
-        "K-Trap"
+        "Rick Ross"
       ]
     },
     {
-      "title": "G Love",
+      "title": "Home",
       "artists": [
-        "Krept & Konan"
+        "Knucks"
+      ]
+    },
+    {
+      "title": "You're Shining",
+      "artists": [
+        "Styles & Breeze"
+      ]
+    },
+    {
+      "title": "On The Way Home (feat. Bowzer Boss)",
+      "artists": [
+        "JayKae"
+      ]
+    },
+    {
+      "title": "Like Rihanna",
+      "artists": [
+        "Young Zerka"
+      ]
+    },
+    {
+      "title": "Intro",
+      "artists": [
+        "Digga D"
+      ]
+    },
+    {
+      "title": "It Bend Like Banana",
+      "artists": [
+        "Vybz Kartel"
+      ]
+    },
+    {
+      "title": "Goodums - Sammy Virji Remix",
+      "artists": [
+        "Unknown T"
+      ]
+    },
+    {
+      "title": "It Wasn't Me",
+      "artists": [
+        "Shaggy"
+      ]
+    },
+    {
+      "title": "DJ Party (Monster)",
+      "artists": [
+        "wewantwraiths"
+      ]
+    },
+    {
+      "title": "Don't Rush (feat. Headie One)",
+      "artists": [
+        "Young T & Bugsey"
+      ]
+    },
+    {
+      "title": "Now We're Strangers",
+      "artists": [
+        "Central Cee"
+      ]
+    },
+    {
+      "title": "Slow Down",
+      "artists": [
+        "Booter Bee"
+      ]
+    },
+    {
+      "title": "Blue Denim Jeans - Nia Archives Remix",
+      "artists": [
+        "p-rallel"
+      ]
+    },
+    {
+      "title": "Runnin",
+      "artists": [
+        "Fredo"
+      ]
+    },
+    {
+      "title": "Dave Flow",
+      "artists": [
+        "Fredo"
+      ]
+    },
+    {
+      "title": "Surely",
+      "artists": [
+        "Dutchavelli"
+      ]
+    },
+    {
+      "title": "Hookah",
+      "artists": [
+        "Tyga"
+      ]
+    },
+    {
+      "title": "Notice Me",
+      "artists": [
+        "SKEETE"
+      ]
+    },
+    {
+      "title": "Headache",
+      "artists": [
+        "JayKae"
+      ]
+    },
+    {
+      "title": "July",
+      "artists": [
+        "Hozier"
+      ]
+    },
+    {
+      "title": "Lock Doh",
+      "artists": [
+        "Giggs"
+      ]
+    },
+    {
+      "title": "sakpase",
+      "artists": [
+        "Gunna"
+      ]
+    },
+    {
+      "title": "Three Musketeers",
+      "artists": [
+        "Knucks"
+      ]
+    },
+    {
+      "title": "Tropical",
+      "artists": [
+        "SL"
+      ]
+    },
+    {
+      "title": "Money and Beef",
+      "artists": [
+        "Loski"
+      ]
+    },
+    {
+      "title": "Mad About Bars",
+      "artists": [
+        "AM"
+      ]
+    },
+    {
+      "title": "REALA CHICK",
+      "artists": [
+        "Unknown T"
+      ]
+    },
+    {
+      "title": "Little More Love",
+      "artists": [
+        "AJ Tracey"
+      ]
+    },
+    {
+      "title": "Dem Boy Paigon",
+      "artists": [
+        "J Hus"
+      ]
+    },
+    {
+      "title": "4x4",
+      "artists": [
+        "Young T & Bugsey"
+      ]
+    },
+    {
+      "title": "Only If You Knew",
+      "artists": [
+        "Dutchavelli"
+      ]
+    },
+    {
+      "title": "Important",
+      "artists": [
+        "M Huncho"
       ]
     }
   ]
