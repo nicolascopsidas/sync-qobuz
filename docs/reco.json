@@ -1,233 +1,215 @@
 {
   "title": "Last.fm – Recommandations du jour",
-  "description": "Last.fm (recommandations + voisins) de dascolamenace, mis à jour le 30/11/2026",
+  "description": "Last.fm (recommandations + voisins) de dascolamenace, mis à jour le 01/12/2026",
   "tracklist": [
     {
-      "title": "Who Said Goons Don't Cry?",
+      "title": "P4DP",
       "artists": [
-        "Nino Uptown"
+        "Digga D"
       ]
     },
     {
-      "title": "What I Wanna",
-      "artists": [
-        "MOSTACK"
-      ]
-    },
-    {
-      "title": "My Savages",
-      "artists": [
-        "Future"
-      ]
-    },
-    {
-      "title": "XO TOUR Llif3",
-      "artists": [
-        "Lil Uzi Vert"
-      ]
-    },
-    {
-      "title": "Dreams and Nightmares",
-      "artists": [
-        "Meek Mill"
-      ]
-    },
-    {
-      "title": "Spin This Coupe",
-      "artists": [
-        "Abra Cadabra"
-      ]
-    },
-    {
-      "title": "Just One Second - Apex Remix",
-      "artists": [
-        "London Elektricity"
-      ]
-    },
-    {
-      "title": "Deep Pockets",
-      "artists": [
-        "Drake"
-      ]
-    },
-    {
-      "title": "Boxes Of Bush",
-      "artists": [
-        "Bugzy Malone"
-      ]
-    },
-    {
-      "title": "Ghosts 'n' Stuff",
-      "artists": [
-        "deadmau5"
-      ]
-    },
-    {
-      "title": "In the End",
-      "artists": [
-        "Linkin Park"
-      ]
-    },
-    {
-      "title": "risk it all",
-      "artists": [
-        "kwn"
-      ]
-    },
-    {
-      "title": "Trojan Horse",
-      "artists": [
-        "Dave"
-      ]
-    },
-    {
-      "title": "Kills",
-      "artists": [
-        "Chief Keef"
-      ]
-    },
-    {
-      "title": "RMB (Ring My Bell)",
+      "title": "Baby (Feat. Ashanti)",
       "artists": [
         "Aitch"
       ]
     },
     {
-      "title": "You & Me (Flume remix)",
+      "title": "Unsigned",
       "artists": [
-        "Disclosure"
+        "Hardy Caprio"
       ]
     },
     {
-      "title": "Bentayga",
+      "title": "ONCE IN A WHILE (feat. HEADIE ONE)",
       "artists": [
-        "DigDat"
+        "OFB"
       ]
     },
     {
-      "title": "Letter to my fans",
+      "title": "It's A Dream (feat. Lil Uzi Vert)",
+      "artists": [
+        "Snow Strippers"
+      ]
+    },
+    {
+      "title": "Champion (feat. Chris Brown)",
+      "artists": [
+        "Chip"
+      ]
+    },
+    {
+      "title": "Cuban Links",
       "artists": [
         "Skrapz"
       ]
     },
     {
-      "title": "Rain",
+      "title": "On Deck (Remix) [feat. Rv, Kush, Double Lz, Bandokay, Lowkey OFB & Dezzie]",
       "artists": [
-        "Aitch"
+        "Abra Cadabra"
       ]
     },
     {
-      "title": "Killin' Off",
+      "title": "God's Clever",
       "artists": [
         "Meekz"
       ]
     },
     {
-      "title": "Dreads in Plats",
+      "title": "Pour Me Another One",
       "artists": [
-        "D-Block Europe"
+        "Krept & Konan"
       ]
     },
     {
-      "title": "Shine Girl (feat. Stormzy)",
-      "artists": [
-        "MOSTACK"
-      ]
-    },
-    {
-      "title": "Baneful (Lost Tapes 2022)",
-      "artists": [
-        "Tory Lanez"
-      ]
-    },
-    {
-      "title": "Screwface Capital",
+      "title": "Heart Attack",
       "artists": [
         "Dave"
       ]
     },
     {
-      "title": "Dark Knight Dummo (feat. Travis Scott)",
+      "title": "Finesse Out The Gang Way (feat. Lil Baby)",
       "artists": [
-        "Trippie Redd"
+        "Lil Durk"
       ]
     },
     {
-      "title": "Bam Bam",
+      "title": "Situation",
       "artists": [
-        "Sister Nancy"
+        "Nippa"
       ]
     },
     {
-      "title": "Ribena",
+      "title": "24 Hours",
       "artists": [
-        "4am Kru"
+        "Stormzy"
       ]
     },
     {
-      "title": "I'm Still in Love With You",
+      "title": "Zero Zero",
       "artists": [
-        "Marcia Aitken"
+        "Dutchavelli"
       ]
     },
     {
-      "title": "Leon the Professional",
+      "title": "Circles",
       "artists": [
-        "Knucks"
+        "Nines"
       ]
     },
     {
-      "title": "Revenge",
+      "title": "Streatham",
+      "artists": [
+        "Dave"
+      ]
+    },
+    {
+      "title": "Princess Cuts (feat. Young T & Bugsey)",
+      "artists": [
+        "Headie One"
+      ]
+    },
+    {
+      "title": "Fair Trade (feat. Travis Scott)",
+      "artists": [
+        "Drake"
+      ]
+    },
+    {
+      "title": "Money Talks (feat. Dave)",
+      "artists": [
+        "Fredo"
+      ]
+    },
+    {
+      "title": "Wonderwall",
+      "artists": [
+        "Oasis"
+      ]
+    },
+    {
+      "title": "Don't Rush (feat. DaBaby)",
+      "artists": [
+        "Young T & Bugsey"
+      ]
+    },
+    {
+      "title": "Toxic (with Lil Durk)",
+      "artists": [
+        "Summer Walker"
+      ]
+    },
+    {
+      "title": "That's Not Me",
       "artists": [
         "Skepta"
       ]
     },
     {
-      "title": "Люби меня",
+      "title": "Something Special",
       "artists": [
-        "MiyaGi & Endspiel"
+        "Pop Smoke"
       ]
     },
     {
-      "title": "Riding",
+      "title": "P. Family",
       "artists": [
-        "M24"
+        "Tory Lanez"
       ]
     },
     {
-      "title": "Sigue",
+      "title": "Indulge (feat. D-Block Europe)",
       "artists": [
-        "Beny Jr"
+        "M Huncho"
       ]
     },
     {
-      "title": "DAILY DUPPY",
+      "title": "7 Days",
       "artists": [
-        "Bugzy Malone"
+        "Knucks"
       ]
     },
     {
-      "title": "Lone",
+      "title": "Straight Drop 2",
       "artists": [
-        "Tyler, The Creator"
+        "Asco"
       ]
     },
     {
-      "title": "I'm On One",
+      "title": "Hooligan (feat. The Streets)",
       "artists": [
-        "DJ Khaled"
+        "JayKae"
       ]
     },
     {
-      "title": "Everyday (Netsky Remix)",
+      "title": "fuck love",
       "artists": [
-        "Rusko"
+        "XXXTENTACION"
       ]
     },
     {
-      "title": "STFU",
+      "title": "Teddy Bruckshot 2",
+      "artists": [
+        "Loski"
+      ]
+    },
+    {
+      "title": "2k17",
       "artists": [
         "Digga D"
+      ]
+    },
+    {
+      "title": "Top",
+      "artists": [
+        "Lil Uzi Vert"
+      ]
+    },
+    {
+      "title": "Your Lovin' (feat. MØ & Yxng Bane)",
+      "artists": [
+        "Steel Banglez"
       ]
     }
   ]
