@@ -1,215 +1,155 @@
 {
   "title": "Last.fm – Recommandations du jour",
-  "description": "Last.fm (recommandations + voisins) de dascolamenace, mis à jour le 01/12/2026",
+  "description": "Last.fm (recommandations + voisins) de dascolamenace, mis à jour le 03/12/2026",
   "tracklist": [
     {
-      "title": "P4DP",
-      "artists": [
-        "Digga D"
-      ]
-    },
-    {
-      "title": "Baby (Feat. Ashanti)",
-      "artists": [
-        "Aitch"
-      ]
-    },
-    {
-      "title": "Unsigned",
-      "artists": [
-        "Hardy Caprio"
-      ]
-    },
-    {
-      "title": "ONCE IN A WHILE (feat. HEADIE ONE)",
-      "artists": [
-        "OFB"
-      ]
-    },
-    {
-      "title": "It's A Dream (feat. Lil Uzi Vert)",
-      "artists": [
-        "Snow Strippers"
-      ]
-    },
-    {
-      "title": "Champion (feat. Chris Brown)",
-      "artists": [
-        "Chip"
-      ]
-    },
-    {
-      "title": "Cuban Links",
-      "artists": [
-        "Skrapz"
-      ]
-    },
-    {
-      "title": "On Deck (Remix) [feat. Rv, Kush, Double Lz, Bandokay, Lowkey OFB & Dezzie]",
-      "artists": [
-        "Abra Cadabra"
-      ]
-    },
-    {
-      "title": "God's Clever",
-      "artists": [
-        "Meekz"
-      ]
-    },
-    {
-      "title": "Pour Me Another One",
-      "artists": [
-        "Krept & Konan"
-      ]
-    },
-    {
-      "title": "Heart Attack",
-      "artists": [
-        "Dave"
-      ]
-    },
-    {
-      "title": "Finesse Out The Gang Way (feat. Lil Baby)",
-      "artists": [
-        "Lil Durk"
-      ]
-    },
-    {
-      "title": "Situation",
-      "artists": [
-        "Nippa"
-      ]
-    },
-    {
-      "title": "24 Hours",
-      "artists": [
-        "Stormzy"
-      ]
-    },
-    {
-      "title": "Zero Zero",
-      "artists": [
-        "Dutchavelli"
-      ]
-    },
-    {
-      "title": "Circles",
-      "artists": [
-        "Nines"
-      ]
-    },
-    {
-      "title": "Streatham",
-      "artists": [
-        "Dave"
-      ]
-    },
-    {
-      "title": "Princess Cuts (feat. Young T & Bugsey)",
-      "artists": [
-        "Headie One"
-      ]
-    },
-    {
-      "title": "Fair Trade (feat. Travis Scott)",
-      "artists": [
-        "Drake"
-      ]
-    },
-    {
-      "title": "Money Talks (feat. Dave)",
-      "artists": [
-        "Fredo"
-      ]
-    },
-    {
-      "title": "Wonderwall",
-      "artists": [
-        "Oasis"
-      ]
-    },
-    {
-      "title": "Don't Rush (feat. DaBaby)",
-      "artists": [
-        "Young T & Bugsey"
-      ]
-    },
-    {
-      "title": "Toxic (with Lil Durk)",
-      "artists": [
-        "Summer Walker"
-      ]
-    },
-    {
-      "title": "That's Not Me",
-      "artists": [
-        "Skepta"
-      ]
-    },
-    {
-      "title": "Something Special",
-      "artists": [
-        "Pop Smoke"
-      ]
-    },
-    {
-      "title": "P. Family",
-      "artists": [
-        "Tory Lanez"
-      ]
-    },
-    {
-      "title": "Indulge (feat. D-Block Europe)",
-      "artists": [
-        "M Huncho"
-      ]
-    },
-    {
-      "title": "7 Days",
-      "artists": [
-        "Knucks"
-      ]
-    },
-    {
-      "title": "Straight Drop 2",
-      "artists": [
-        "Asco"
-      ]
-    },
-    {
-      "title": "Hooligan (feat. The Streets)",
-      "artists": [
-        "JayKae"
-      ]
-    },
-    {
-      "title": "fuck love",
-      "artists": [
-        "XXXTENTACION"
-      ]
-    },
-    {
-      "title": "Teddy Bruckshot 2",
-      "artists": [
-        "Loski"
-      ]
-    },
-    {
-      "title": "2k17",
-      "artists": [
-        "Digga D"
-      ]
-    },
-    {
-      "title": "Top",
+      "title": "Homecoming",
       "artists": [
         "Lil Uzi Vert"
       ]
     },
     {
-      "title": "Your Lovin' (feat. MØ & Yxng Bane)",
+      "title": "Fashion Week (feat. AJ Tracey & MoStack)",
       "artists": [
         "Steel Banglez"
+      ]
+    },
+    {
+      "title": "No Weapons (feat. Jim Legxacy)",
+      "artists": [
+        "Dave"
+      ]
+    },
+    {
+      "title": "Common Sense",
+      "artists": [
+        "J Hus"
+      ]
+    },
+    {
+      "title": "NOT YOUR FLOW",
+      "artists": [
+        "lackvill"
+      ]
+    },
+    {
+      "title": "Streets A Lie",
+      "artists": [
+        "Tion Wayne"
+      ]
+    },
+    {
+      "title": "Nookie",
+      "artists": [
+        "D-Block Europe"
+      ]
+    },
+    {
+      "title": "Millions",
+      "artists": [
+        "Nines"
+      ]
+    },
+    {
+      "title": "Pump 101",
+      "artists": [
+        "Digga D"
+      ]
+    },
+    {
+      "title": "Skeletons",
+      "artists": [
+        "Bugzy Malone"
+      ]
+    },
+    {
+      "title": "the way i see things",
+      "artists": [
+        "Lil Peep"
+      ]
+    },
+    {
+      "title": "Blow a Check",
+      "artists": [
+        "Zoey Dollaz"
+      ]
+    },
+    {
+      "title": "Out Of Nowhere",
+      "artists": [
+        "Bugzy Malone"
+      ]
+    },
+    {
+      "title": "Retail Therapy",
+      "artists": [
+        "Central Cee"
+      ]
+    },
+    {
+      "title": "2 Summers",
+      "artists": [
+        "Kwengface"
+      ]
+    },
+    {
+      "title": "My My My",
+      "artists": [
+        "Armand van Helden"
+      ]
+    },
+    {
+      "title": "Roll The Dice (feat. Stamina MC & Lily Allen)",
+      "artists": [
+        "Shy FX"
+      ]
+    },
+    {
+      "title": "Big Poppa - 2007 Remaster",
+      "artists": [
+        "The Notorious B.I.G."
+      ]
+    },
+    {
+      "title": "Free Fall (feat. J. Cole)",
+      "artists": [
+        "Tems"
+      ]
+    },
+    {
+      "title": "41 Gelato",
+      "artists": [
+        "Baby Mane"
+      ]
+    },
+    {
+      "title": "Our 25th Birthday",
+      "artists": [
+        "Dave"
+      ]
+    },
+    {
+      "title": "Wiley Flow",
+      "artists": [
+        "Stormzy"
+      ]
+    },
+    {
+      "title": "First Week Out",
+      "artists": [
+        "Jdot Breezy"
+      ]
+    },
+    {
+      "title": "8 Style II",
+      "artists": [
+        "DigDat"
+      ]
+    },
+    {
+      "title": "Crazy Love",
+      "artists": [
+        "Tion Wayne"
       ]
     }
   ]
