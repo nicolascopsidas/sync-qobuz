@@ -1,155 +1,209 @@
 {
   "title": "Last.fm – Recommandations du jour",
-  "description": "Last.fm (recommandations + voisins) de dascolamenace, mis à jour le 03/12/2026",
+  "description": "Last.fm (recommandations + voisins) de dascolamenace, mis à jour le 04/12/2026",
   "tracklist": [
     {
-      "title": "Homecoming",
+      "title": "Mixed Emotions",
       "artists": [
-        "Lil Uzi Vert"
+        "Abra Cadabra"
       ]
     },
     {
-      "title": "Fashion Week (feat. AJ Tracey & MoStack)",
+      "title": "Fall",
       "artists": [
-        "Steel Banglez"
+        "Davido"
       ]
     },
     {
-      "title": "No Weapons (feat. Jim Legxacy)",
+      "title": "Number One Candidate",
       "artists": [
-        "Dave"
+        "AntsLive"
       ]
     },
     {
-      "title": "Common Sense",
+      "title": "Loaf Man",
       "artists": [
-        "J Hus"
+        "Tunde"
       ]
     },
     {
-      "title": "NOT YOUR FLOW",
-      "artists": [
-        "lackvill"
-      ]
-    },
-    {
-      "title": "Streets A Lie",
-      "artists": [
-        "Tion Wayne"
-      ]
-    },
-    {
-      "title": "Nookie",
-      "artists": [
-        "D-Block Europe"
-      ]
-    },
-    {
-      "title": "Millions",
-      "artists": [
-        "Nines"
-      ]
-    },
-    {
-      "title": "Pump 101",
-      "artists": [
-        "Digga D"
-      ]
-    },
-    {
-      "title": "Skeletons",
-      "artists": [
-        "Bugzy Malone"
-      ]
-    },
-    {
-      "title": "the way i see things",
-      "artists": [
-        "Lil Peep"
-      ]
-    },
-    {
-      "title": "Blow a Check",
-      "artists": [
-        "Zoey Dollaz"
-      ]
-    },
-    {
-      "title": "Out Of Nowhere",
-      "artists": [
-        "Bugzy Malone"
-      ]
-    },
-    {
-      "title": "Retail Therapy",
-      "artists": [
-        "Central Cee"
-      ]
-    },
-    {
-      "title": "2 Summers",
-      "artists": [
-        "Kwengface"
-      ]
-    },
-    {
-      "title": "My My My",
-      "artists": [
-        "Armand van Helden"
-      ]
-    },
-    {
-      "title": "Roll The Dice (feat. Stamina MC & Lily Allen)",
-      "artists": [
-        "Shy FX"
-      ]
-    },
-    {
-      "title": "Big Poppa - 2007 Remaster",
-      "artists": [
-        "The Notorious B.I.G."
-      ]
-    },
-    {
-      "title": "Free Fall (feat. J. Cole)",
-      "artists": [
-        "Tems"
-      ]
-    },
-    {
-      "title": "41 Gelato",
-      "artists": [
-        "Baby Mane"
-      ]
-    },
-    {
-      "title": "Our 25th Birthday",
-      "artists": [
-        "Dave"
-      ]
-    },
-    {
-      "title": "Wiley Flow",
+      "title": "Shut Up",
       "artists": [
         "Stormzy"
       ]
     },
     {
-      "title": "First Week Out",
+      "title": "Wish (feat. Trippie Redd) - Trippie Mix",
       "artists": [
-        "Jdot Breezy"
+        "Diplo"
       ]
     },
     {
-      "title": "8 Style II",
+      "title": "FOR AN ANGEL e-werk club mix",
       "artists": [
-        "DigDat"
+        "Paul van Dyk"
       ]
     },
     {
-      "title": "Crazy Love",
+      "title": "Three Rivers",
+      "artists": [
+        "Dave"
+      ]
+    },
+    {
+      "title": "Conditionnés à décevoir (Affamé #15)",
+      "artists": [
+        "Zamdane"
+      ]
+    },
+    {
+      "title": "Cool With Me (feat. M1llionz)",
+      "artists": [
+        "Dutchavelli"
+      ]
+    },
+    {
+      "title": "Amsterdam",
+      "artists": [
+        "Rick Ross"
+      ]
+    },
+    {
+      "title": "BedRock",
+      "artists": [
+        "Young Money"
+      ]
+    },
+    {
+      "title": "Energy",
+      "artists": [
+        "Digga D"
+      ]
+    },
+    {
+      "title": "I Am (Lil Baby & Gunna)",
+      "artists": [
+        "Lil Baby"
+      ]
+    },
+    {
+      "title": "Putana",
+      "artists": [
+        "Ninho"
+      ]
+    },
+    {
+      "title": "Chapter 16 (feat. Kano)",
+      "artists": [
+        "Dave"
+      ]
+    },
+    {
+      "title": "Mad About Bars",
+      "artists": [
+        "Mixtape Madness"
+      ]
+    },
+    {
+      "title": "Say It",
+      "artists": [
+        "Tory Lanez"
+      ]
+    },
+    {
+      "title": "Many Men (Wish Death)",
+      "artists": [
+        "50 Cent"
+      ]
+    },
+    {
+      "title": "Professor X",
+      "artists": [
+        "Dave"
+      ]
+    },
+    {
+      "title": "Bullet From A Gun",
+      "artists": [
+        "Skepta"
+      ]
+    },
+    {
+      "title": "Best Life",
+      "artists": [
+        "Hardy Caprio"
+      ]
+    },
+    {
+      "title": "On Da Flo",
+      "artists": [
+        "Boohavinn"
+      ]
+    },
+    {
+      "title": "Gangsteritus (feat. Tiggs Da Author)",
+      "artists": [
+        "Potter Payper"
+      ]
+    },
+    {
+      "title": "M.E.N II",
+      "artists": [
+        "Bugzy Malone"
+      ]
+    },
+    {
+      "title": "For an Angel - PVD Angel In Heaven Radio Edit",
+      "artists": [
+        "Paul van Dyk"
+      ]
+    },
+    {
+      "title": "Marathon",
+      "artists": [
+        "Skrapz"
+      ]
+    },
+    {
+      "title": "Ordinary People (feat. JP Cooper)",
+      "artists": [
+        "Bugzy Malone"
+      ]
+    },
+    {
+      "title": "Home P*ssy",
+      "artists": [
+        "D-Block Europe"
+      ]
+    },
+    {
+      "title": "Pain Is The Essence",
+      "artists": [
+        "Giggs"
+      ]
+    },
+    {
+      "title": "Teddy Bruckshot",
+      "artists": [
+        "Loski"
+      ]
+    },
+    {
+      "title": "Don't Waste My Time",
+      "artists": [
+        "Krept & Konan"
+      ]
+    },
+    {
+      "title": "Old Dilemma",
       "artists": [
         "Tion Wayne"
+      ]
+    },
+    {
+      "title": "Quincy Promes",
+      "artists": [
+        "Kwengface"
       ]
     }
   ]
