@@ -1,209 +1,179 @@
 {
   "title": "Last.fm – Recommandations du jour",
-  "description": "Last.fm (recommandations + voisins) de dascolamenace, mis à jour le 04/12/2026",
+  "description": "Last.fm (recommandations + voisins) de dascolamenace, mis à jour le 05/12/2026",
   "tracklist": [
     {
-      "title": "Mixed Emotions",
+      "title": "Blessings",
       "artists": [
-        "Abra Cadabra"
+        "Knucks"
       ]
     },
     {
-      "title": "Fall",
-      "artists": [
-        "Davido"
-      ]
-    },
-    {
-      "title": "Number One Candidate",
-      "artists": [
-        "AntsLive"
-      ]
-    },
-    {
-      "title": "Loaf Man",
-      "artists": [
-        "Tunde"
-      ]
-    },
-    {
-      "title": "Shut Up",
-      "artists": [
-        "Stormzy"
-      ]
-    },
-    {
-      "title": "Wish (feat. Trippie Redd) - Trippie Mix",
-      "artists": [
-        "Diplo"
-      ]
-    },
-    {
-      "title": "FOR AN ANGEL e-werk club mix",
-      "artists": [
-        "Paul van Dyk"
-      ]
-    },
-    {
-      "title": "Three Rivers",
-      "artists": [
-        "Dave"
-      ]
-    },
-    {
-      "title": "Conditionnés à décevoir (Affamé #15)",
-      "artists": [
-        "Zamdane"
-      ]
-    },
-    {
-      "title": "Cool With Me (feat. M1llionz)",
-      "artists": [
-        "Dutchavelli"
-      ]
-    },
-    {
-      "title": "Amsterdam",
-      "artists": [
-        "Rick Ross"
-      ]
-    },
-    {
-      "title": "BedRock",
-      "artists": [
-        "Young Money"
-      ]
-    },
-    {
-      "title": "Energy",
-      "artists": [
-        "Digga D"
-      ]
-    },
-    {
-      "title": "I Am (Lil Baby & Gunna)",
-      "artists": [
-        "Lil Baby"
-      ]
-    },
-    {
-      "title": "Putana",
-      "artists": [
-        "Ninho"
-      ]
-    },
-    {
-      "title": "Chapter 16 (feat. Kano)",
-      "artists": [
-        "Dave"
-      ]
-    },
-    {
-      "title": "Mad About Bars",
-      "artists": [
-        "Mixtape Madness"
-      ]
-    },
-    {
-      "title": "Say It",
-      "artists": [
-        "Tory Lanez"
-      ]
-    },
-    {
-      "title": "Many Men (Wish Death)",
-      "artists": [
-        "50 Cent"
-      ]
-    },
-    {
-      "title": "Professor X",
-      "artists": [
-        "Dave"
-      ]
-    },
-    {
-      "title": "Bullet From A Gun",
-      "artists": [
-        "Skepta"
-      ]
-    },
-    {
-      "title": "Best Life",
-      "artists": [
-        "Hardy Caprio"
-      ]
-    },
-    {
-      "title": "On Da Flo",
-      "artists": [
-        "Boohavinn"
-      ]
-    },
-    {
-      "title": "Gangsteritus (feat. Tiggs Da Author)",
-      "artists": [
-        "Potter Payper"
-      ]
-    },
-    {
-      "title": "M.E.N II",
-      "artists": [
-        "Bugzy Malone"
-      ]
-    },
-    {
-      "title": "For an Angel - PVD Angel In Heaven Radio Edit",
-      "artists": [
-        "Paul van Dyk"
-      ]
-    },
-    {
-      "title": "Marathon",
-      "artists": [
-        "Skrapz"
-      ]
-    },
-    {
-      "title": "Ordinary People (feat. JP Cooper)",
-      "artists": [
-        "Bugzy Malone"
-      ]
-    },
-    {
-      "title": "Home P*ssy",
-      "artists": [
-        "D-Block Europe"
-      ]
-    },
-    {
-      "title": "Pain Is The Essence",
-      "artists": [
-        "Giggs"
-      ]
-    },
-    {
-      "title": "Teddy Bruckshot",
+      "title": "Anglo Saxon (feat. Blanco)",
       "artists": [
         "Loski"
       ]
     },
     {
-      "title": "Don't Waste My Time",
+      "title": "Mo Bamba",
       "artists": [
-        "Krept & Konan"
+        "Sheck Wes"
       ]
     },
     {
-      "title": "Old Dilemma",
+      "title": "Mad About Bars - S5-E26",
       "artists": [
-        "Tion Wayne"
+        "Mixtape Madness"
       ]
     },
     {
-      "title": "Quincy Promes",
+      "title": "Antenna - UK Radio Edit",
       "artists": [
-        "Kwengface"
+        "Fuse ODG"
+      ]
+    },
+    {
+      "title": "Triflin Hoes",
+      "artists": [
+        "Lil Durk"
+      ]
+    },
+    {
+      "title": "Fear",
+      "artists": [
+        "Drake"
+      ]
+    },
+    {
+      "title": "Better Dayz",
+      "artists": [
+        "2Pac"
+      ]
+    },
+    {
+      "title": "DÁKITI",
+      "artists": [
+        "Bad Bunny"
+      ]
+    },
+    {
+      "title": "Ay Caramba",
+      "artists": [
+        "Stay Flee Get Lizzy"
+      ]
+    },
+    {
+      "title": "Un-thinkable (I'm Ready) (feat. Drake) - Remix",
+      "artists": [
+        "Alicia Keys"
+      ]
+    },
+    {
+      "title": "Bands (feat. Ohgeesy, Fenix Flexin & Master Kato)",
+      "artists": [
+        "Shoreline Mafia"
+      ]
+    },
+    {
+      "title": "Woi",
+      "artists": [
+        "Digga D"
+      ]
+    },
+    {
+      "title": "Uuugly",
+      "artists": [
+        "Drake"
+      ]
+    },
+    {
+      "title": "One and Only (feat. Ella Mai)",
+      "artists": [
+        "J Hus"
+      ]
+    },
+    {
+      "title": "Mad About Bars - S4-E18 P1",
+      "artists": [
+        "Meekz"
+      ]
+    },
+    {
+      "title": "Joie de filles (feat. Vacra)",
+      "artists": [
+        "Lacrim"
+      ]
+    },
+    {
+      "title": "Hollow Be Thy Squad",
+      "artists": [
+        "Xavier Wulf"
+      ]
+    },
+    {
+      "title": "Follow God",
+      "artists": [
+        "Kanye West"
+      ]
+    },
+    {
+      "title": "Round Here",
+      "artists": [
+        "Potter Payper"
+      ]
+    },
+    {
+      "title": "V",
+      "artists": [
+        "Booba"
+      ]
+    },
+    {
+      "title": "the kill 2",
+      "artists": [
+        "Lex Amarni"
+      ]
+    },
+    {
+      "title": "Look Alive (feat. Drake)",
+      "artists": [
+        "BlocBoy JB"
+      ]
+    },
+    {
+      "title": "Will You Love Me Tomorrow?",
+      "artists": [
+        "Smokey Robinson"
+      ]
+    },
+    {
+      "title": "Know You",
+      "artists": [
+        "wewantwraiths"
+      ]
+    },
+    {
+      "title": "Lord Pretty Flacko Jodye 2 (LPFJ2)",
+      "artists": [
+        "A$AP Rocky"
+      ]
+    },
+    {
+      "title": "Stay Schemin",
+      "artists": [
+        "Rick Ross"
+      ]
+    },
+    {
+      "title": "AirForce",
+      "artists": [
+        "DigDat"
+      ]
+    },
+    {
+      "title": "They Ain't 100",
+      "artists": [
+        "Fredo"
       ]
     }
   ]
