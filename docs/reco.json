@@ -1,179 +1,143 @@
 {
   "title": "Last.fm – Recommandations du jour",
-  "description": "Last.fm (recommandations + voisins) de dascolamenace, mis à jour le 05/12/2026",
+  "description": "Last.fm (recommandations + voisins) de dascolamenace, mis à jour le 06/12/2026",
   "tracklist": [
     {
-      "title": "Blessings",
-      "artists": [
-        "Knucks"
-      ]
-    },
-    {
-      "title": "Anglo Saxon (feat. Blanco)",
-      "artists": [
-        "Loski"
-      ]
-    },
-    {
-      "title": "Mo Bamba",
-      "artists": [
-        "Sheck Wes"
-      ]
-    },
-    {
-      "title": "Mad About Bars - S5-E26",
-      "artists": [
-        "Mixtape Madness"
-      ]
-    },
-    {
-      "title": "Antenna - UK Radio Edit",
-      "artists": [
-        "Fuse ODG"
-      ]
-    },
-    {
-      "title": "Triflin Hoes",
-      "artists": [
-        "Lil Durk"
-      ]
-    },
-    {
-      "title": "Fear",
+      "title": "Days in the East",
       "artists": [
         "Drake"
       ]
     },
     {
-      "title": "Better Dayz",
+      "title": "Mains",
       "artists": [
-        "2Pac"
+        "Skepta"
       ]
     },
     {
-      "title": "DÁKITI",
+      "title": "Crown",
       "artists": [
-        "Bad Bunny"
+        "Stormzy"
       ]
     },
     {
-      "title": "Ay Caramba",
+      "title": "Cheer Up Baby",
       "artists": [
-        "Stay Flee Get Lizzy"
+        "Inhaler"
       ]
     },
     {
-      "title": "Un-thinkable (I'm Ready) (feat. Drake) - Remix",
+      "title": "Day Date",
       "artists": [
-        "Alicia Keys"
+        "Clavish"
       ]
     },
     {
-      "title": "Bands (feat. Ohgeesy, Fenix Flexin & Master Kato)",
+      "title": "10th Floor (feat. Potter Payper)",
       "artists": [
-        "Shoreline Mafia"
+        "Clavish"
       ]
     },
     {
-      "title": "Woi",
+      "title": "Comin' Through",
       "artists": [
-        "Digga D"
+        "The War on Drugs"
       ]
     },
     {
-      "title": "Uuugly",
+      "title": "Drive By",
       "artists": [
-        "Drake"
+        "Tion Wayne"
       ]
     },
     {
-      "title": "One and Only (feat. Ella Mai)",
+      "title": "DON'T YOU LIE",
       "artists": [
-        "J Hus"
+        "Offset"
       ]
     },
     {
-      "title": "Mad About Bars - S4-E18 P1",
+      "title": "beibs in the trap",
       "artists": [
-        "Meekz"
+        "Travis Scott"
       ]
     },
     {
-      "title": "Joie de filles (feat. Vacra)",
+      "title": "Balader",
+      "artists": [
+        "Soolking"
+      ]
+    },
+    {
+      "title": "GTTB",
+      "artists": [
+        "Chip"
+      ]
+    },
+    {
+      "title": "Θ. Macarena",
+      "artists": [
+        "Damso"
+      ]
+    },
+    {
+      "title": "John Vuli Gate (feat. Ntosh Gazi & Colano)",
+      "artists": [
+        "Mapara A Jazz"
+      ]
+    },
+    {
+      "title": "No Letting Go",
+      "artists": [
+        "Wayne Wonder"
+      ]
+    },
+    {
+      "title": "Barbade",
       "artists": [
         "Lacrim"
       ]
     },
     {
-      "title": "Hollow Be Thy Squad",
-      "artists": [
-        "Xavier Wulf"
-      ]
-    },
-    {
-      "title": "Follow God",
-      "artists": [
-        "Kanye West"
-      ]
-    },
-    {
-      "title": "Round Here",
-      "artists": [
-        "Potter Payper"
-      ]
-    },
-    {
-      "title": "V",
-      "artists": [
-        "Booba"
-      ]
-    },
-    {
-      "title": "the kill 2",
-      "artists": [
-        "Lex Amarni"
-      ]
-    },
-    {
-      "title": "Look Alive (feat. Drake)",
-      "artists": [
-        "BlocBoy JB"
-      ]
-    },
-    {
-      "title": "Will You Love Me Tomorrow?",
-      "artists": [
-        "Smokey Robinson"
-      ]
-    },
-    {
-      "title": "Know You",
-      "artists": [
-        "wewantwraiths"
-      ]
-    },
-    {
-      "title": "Lord Pretty Flacko Jodye 2 (LPFJ2)",
-      "artists": [
-        "A$AP Rocky"
-      ]
-    },
-    {
-      "title": "Stay Schemin",
-      "artists": [
-        "Rick Ross"
-      ]
-    },
-    {
-      "title": "AirForce",
+      "title": "6ix 9ine (feat. K-Trap)",
       "artists": [
         "DigDat"
       ]
     },
     {
-      "title": "They Ain't 100",
+      "title": "can't leave without it",
       "artists": [
-        "Fredo"
+        "21 Savage"
+      ]
+    },
+    {
+      "title": "En Route",
+      "artists": [
+        "Young T & Bugsey"
+      ]
+    },
+    {
+      "title": "Flower In A Hurricane (feat. Tame Impala, SZA, King Gizzard & the Lizard Wizard) [From GTAVI: Original Score]",
+      "artists": [
+        "Justice"
+      ]
+    },
+    {
+      "title": "London (feat. Tion Wayne)",
+      "artists": [
+        "M24"
+      ]
+    },
+    {
+      "title": "No Estuviste En Lo Malo",
+      "artists": [
+        "Morad"
+      ]
+    },
+    {
+      "title": "Body (Remix) [feat. ArrDee, E1 (3x3), ZT (3x3), Bugzy Malone, Buni, Fivio Foreign & Darkoo]",
+      "artists": [
+        "Tion Wayne"
       ]
     }
   ]
