@@ -1,143 +1,173 @@
 {
   "title": "Last.fm – Recommandations du jour",
-  "description": "Last.fm (recommandations + voisins) de dascolamenace, mis à jour le 08/12/2026",
+  "description": "Last.fm (recommandations + voisins) de dascolamenace, mis à jour le 09/12/2026",
   "tracklist": [
     {
-      "title": "We Paid (feat. 42 Dugg)",
+      "title": "The Fox (What Does The Fox Say?)",
       "artists": [
-        "Lil Baby"
+        "Ylvis"
       ]
     },
     {
-      "title": "OT Boppin",
+      "title": "Hide & Seek",
       "artists": [
-        "OFB"
+        "Stormzy"
       ]
     },
     {
-      "title": "NY In June",
+      "title": "Music Sounds Better With You",
       "artists": [
-        "Pi’erre Bourne"
+        "Stardust"
       ]
     },
     {
-      "title": "Uptown (feat. Chy Cartier)",
+      "title": "If I Ruled The World (Imagine That) (feat. Lauryn Hill)",
       "artists": [
-        "Loski"
+        "Nas"
       ]
     },
     {
-      "title": "No Difference",
+      "title": "Girly Girl",
       "artists": [
-        "Clavish"
+        "Rootz N Creation"
       ]
     },
     {
-      "title": "Ladies",
+      "title": "Melody",
       "artists": [
-        "slowthai"
+        "Skepta"
       ]
     },
     {
-      "title": "Hood Scars 2 (with Lil Tjay)",
+      "title": "Hello! Ma Baby",
       "artists": [
-        "J.I the Prince of N.Y"
+        "The Chordettes"
       ]
     },
     {
-      "title": "Love Hurts (feat. Travis Scott)",
+      "title": "The Cold Room - S1-E12",
       "artists": [
-        "Playboi Carti"
+        "Mixtape Madness"
       ]
     },
     {
-      "title": "Mar-a-Lago",
+      "title": "like i need u",
       "artists": [
-        "Freddie Gibbs"
+        "keshi"
       ]
     },
     {
-      "title": "Gangsteritus",
+      "title": "Bad Luck",
+      "artists": [
+        "SL"
+      ]
+    },
+    {
+      "title": "Daily Duppy (feat. GRM Daily)",
+      "artists": [
+        "Nines"
+      ]
+    },
+    {
+      "title": "Never Left",
       "artists": [
         "Potter Payper"
       ]
     },
     {
-      "title": "Ghetto",
+      "title": "Opp Thot",
       "artists": [
-        "Akon"
+        "Poundz"
       ]
     },
     {
-      "title": "Good Dreams",
+      "title": "JCB",
       "artists": [
-        "Reek0"
+        "Nizlopi"
       ]
     },
     {
-      "title": "La Machine",
+      "title": "Sunflower",
       "artists": [
-        "Aya Nakamura"
+        "Rex Orange County"
       ]
     },
     {
-      "title": "wgft (Remix) [feat. Chris Brown]",
+      "title": "Lemme Go",
       "artists": [
-        "Gunna"
+        "Julian Marley"
       ]
     },
     {
-      "title": "Love",
+      "title": "Halverwege",
       "artists": [
-        "SDM"
+        "Suzan & Freek"
       ]
     },
     {
-      "title": "Freestyle",
-      "artists": [
-        "Lil Baby"
-      ]
-    },
-    {
-      "title": "8 Missed Calls",
-      "artists": [
-        "Nafe Smallz"
-      ]
-    },
-    {
-      "title": "Paper Planes",
-      "artists": [
-        "Ghostface600"
-      ]
-    },
-    {
-      "title": "In For It",
-      "artists": [
-        "Tory Lanez"
-      ]
-    },
-    {
-      "title": "Poly",
-      "artists": [
-        "Daphni"
-      ]
-    },
-    {
-      "title": "A.W.A",
-      "artists": [
-        "Lacrim"
-      ]
-    },
-    {
-      "title": "Bad (feat. Yungen, MoStack, Mr Eazi & Not3s)",
-      "artists": [
-        "Steel Banglez"
-      ]
-    },
-    {
-      "title": "I Dunno (feat. Dutchavelli & Stormzy)",
+      "title": "IFTK",
       "artists": [
         "Tion Wayne"
+      ]
+    },
+    {
+      "title": "I Know It's Over - 2011 Remaster",
+      "artists": [
+        "The Smiths"
+      ]
+    },
+    {
+      "title": "Gravity (feat. Tyler, The Creator)",
+      "artists": [
+        "Brent Faiyaz"
+      ]
+    },
+    {
+      "title": "True Heavyweight",
+      "artists": [
+        "Devilman"
+      ]
+    },
+    {
+      "title": "Advice",
+      "artists": [
+        "Cadet"
+      ]
+    },
+    {
+      "title": "Sativa",
+      "artists": [
+        "Jhené Aiko"
+      ]
+    },
+    {
+      "title": "Gentleman",
+      "artists": [
+        "SL"
+      ]
+    },
+    {
+      "title": "Straight Murder (Giggs & David) [feat. Dave]",
+      "artists": [
+        "Giggs"
+      ]
+    },
+    {
+      "title": "Hitz",
+      "artists": [
+        "Chase & Status"
+      ]
+    },
+    {
+      "title": "Silence",
+      "artists": [
+        "Marshmello"
+      ]
+    },
+    {
+      "title": "Ten (feat. Skepta)",
+      "artists": [
+        "Central Cee"
       ]
     }
   ]
