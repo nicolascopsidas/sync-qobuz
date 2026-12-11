@@ -1,191 +1,137 @@
 {
   "title": "Last.fm – Recommandations du jour",
-  "description": "Last.fm (recommandations + voisins) de dascolamenace, mis à jour le 10/12/2026",
+  "description": "Last.fm (recommandations + voisins) de dascolamenace, mis à jour le 11/12/2026",
   "tracklist": [
     {
-      "title": "It's a Kuruption Ting",
+      "title": "HARAKIRI",
       "artists": [
-        "Scott Garcia"
+        "MAKAVELIGODD"
       ]
     },
     {
-      "title": "PRAGUE",
+      "title": "i miss you so",
       "artists": [
-        "SL"
+        "Salami Rose Joe Louis"
       ]
     },
     {
-      "title": "Teenage Famous",
+      "title": "Don't Tell A Lie",
       "artists": [
-        "Feng"
+        "The Pretenders"
       ]
     },
     {
-      "title": "Avoid",
+      "title": "Fever",
       "artists": [
-        "Lil Peep"
+        "Vybz Kartel"
       ]
     },
     {
-      "title": "Sessions",
-      "artists": [
-        "Sharkey"
-      ]
-    },
-    {
-      "title": "Body (Remix) [feat. Capo Plaza & Rondodasosa]",
-      "artists": [
-        "Tion Wayne"
-      ]
-    },
-    {
-      "title": "Sally Cinnamon - Single Mix",
-      "artists": [
-        "The Stone Roses"
-      ]
-    },
-    {
-      "title": "Space Boy",
-      "artists": [
-        "Manny Laurenko"
-      ]
-    },
-    {
-      "title": "Praise the Lord (Da Shine) (feat. Skepta)",
-      "artists": [
-        "A$AP Rocky"
-      ]
-    },
-    {
-      "title": "Firestarter",
-      "artists": [
-        "The Prodigy"
-      ]
-    },
-    {
-      "title": "Tunnel Vision",
-      "artists": [
-        "Kodak Black"
-      ]
-    },
-    {
-      "title": "BAILE INoLVIDABLE",
-      "artists": [
-        "Bad Bunny"
-      ]
-    },
-    {
-      "title": "Tout Ira Bien",
-      "artists": [
-        "Booba"
-      ]
-    },
-    {
-      "title": "Dust",
-      "artists": [
-        "Drake"
-      ]
-    },
-    {
-      "title": "A Thousand Trees",
-      "artists": [
-        "Stereophonics"
-      ]
-    },
-    {
-      "title": "Fine$t",
-      "artists": [
-        "Robb Bank$"
-      ]
-    },
-    {
-      "title": "Wow",
-      "artists": [
-        "Tion Wayne"
-      ]
-    },
-    {
-      "title": "Demise",
-      "artists": [
-        "Fairfieldd"
-      ]
-    },
-    {
-      "title": "How I Met My Ex",
-      "artists": [
-        "Dave"
-      ]
-    },
-    {
-      "title": "Closure",
-      "artists": [
-        "Cadet"
-      ]
-    },
-    {
-      "title": "Squad",
-      "artists": [
-        "Chief Keef"
-      ]
-    },
-    {
-      "title": "Pump 101",
+      "title": "Woi",
       "artists": [
         "Digga"
       ]
     },
     {
-      "title": "a lot",
+      "title": "Live For Me",
       "artists": [
-        "21 Savage"
+        "Omar Apollo"
       ]
     },
     {
-      "title": "9",
+      "title": "Can I Call You Rose?",
+      "artists": [
+        "Thee Sacred Souls"
+      ]
+    },
+    {
+      "title": "Cosa Nostra",
+      "artists": [
+        "Youngs Teflon"
+      ]
+    },
+    {
+      "title": "Waiting",
+      "artists": [
+        "Skrapz"
+      ]
+    },
+    {
+      "title": "Pretty Girls Make Graves - 2011 Remaster",
+      "artists": [
+        "The Smiths"
+      ]
+    },
+    {
+      "title": "COS OF YOU",
+      "artists": [
+        "Morrisson"
+      ]
+    },
+    {
+      "title": "Mercury",
+      "artists": [
+        "Dave"
+      ]
+    },
+    {
+      "title": "1000 Nights (feat. Jorja Smith)",
+      "artists": [
+        "JayKae"
+      ]
+    },
+    {
+      "title": "Trophy Kids",
+      "artists": [
+        "Devon Hendryx"
+      ]
+    },
+    {
+      "title": "DON'T KILL THE PARTY (feat. Quavo & Juicy J)",
+      "artists": [
+        "Ty Dolla $ign"
+      ]
+    },
+    {
+      "title": "We Belong Together",
+      "artists": [
+        "Ritchie Valens"
+      ]
+    },
+    {
+      "title": "Big For Your Boots",
+      "artists": [
+        "Stormzy"
+      ]
+    },
+    {
+      "title": "Element",
+      "artists": [
+        "Pop Smoke"
+      ]
+    },
+    {
+      "title": "Up All Night (feat. Nicki Minaj)",
       "artists": [
         "Drake"
       ]
     },
     {
-      "title": "Dope Love",
+      "title": "Been Around",
       "artists": [
-        "Gucci Mane"
+        "Suggz"
       ]
     },
     {
-      "title": "Coward",
+      "title": "The Things",
       "artists": [
-        "Chip"
+        "CB"
       ]
     },
     {
-      "title": "Broken Clocks",
+      "title": "Highs and Lows",
       "artists": [
-        "SZA"
-      ]
-    },
-    {
-      "title": "vampire love",
-      "artists": [
-        "Yung Bruh"
-      ]
-    },
-    {
-      "title": "Deck Of Cards",
-      "artists": [
-        "Monster Florence"
-      ]
-    },
-    {
-      "title": "Crush (feat. Jorja Smith)",
-      "artists": [
-        "AJ Tracey"
-      ]
-    },
-    {
-      "title": "Gustavo Gaviria",
-      "artists": [
-        "Lacrim"
+        "Nafe Smallz"
       ]
     }
   ]
