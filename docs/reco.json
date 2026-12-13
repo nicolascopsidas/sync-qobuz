@@ -1,137 +1,167 @@
 {
   "title": "Last.fm – Recommandations du jour",
-  "description": "Last.fm (recommandations + voisins) de dascolamenace, mis à jour le 12/12/2026",
+  "description": "Last.fm (recommandations + voisins) de dascolamenace, mis à jour le 13/12/2026",
   "tracklist": [
     {
-      "title": "family ties (with Kendrick Lamar)",
+      "title": "Man Don't Care",
       "artists": [
-        "Baby Keem"
+        "JME"
       ]
     },
     {
-      "title": "Take That Risk",
+      "title": "New Dior (feat. D-Block Europe)",
       "artists": [
-        "CB"
+        "DigDat"
       ]
     },
     {
-      "title": "Lo(v/s)er",
+      "title": "For the Night",
       "artists": [
-        "AJ Tracey"
+        "Pop Smoke"
       ]
     },
     {
-      "title": "Quite Buttery",
+      "title": "Soft Spot",
       "artists": [
-        "Count Bass D"
+        "keshi"
       ]
     },
     {
-      "title": "Moving",
+      "title": "Misty",
+      "artists": [
+        "Ella Fitzgerald"
+      ]
+    },
+    {
+      "title": "Skeezers",
+      "artists": [
+        "A Boogie wit da Hoodie"
+      ]
+    },
+    {
+      "title": "La Perla",
+      "artists": [
+        "ROSALÍA"
+      ]
+    },
+    {
+      "title": "Pass Out",
+      "artists": [
+        "Tinie Tempah"
+      ]
+    },
+    {
+      "title": "Suicidal Thoughts",
+      "artists": [
+        "The Notorious B.I.G."
+      ]
+    },
+    {
+      "title": "Come Back Home",
+      "artists": [
+        "BTS"
+      ]
+    },
+    {
+      "title": "Rottweiler",
+      "artists": [
+        "EsDeeKid"
+      ]
+    },
+    {
+      "title": "Die By The Gun",
       "artists": [
         "Bugzy Malone"
       ]
     },
     {
-      "title": "Television / So Far So Good",
+      "title": "Tuscan Leather",
       "artists": [
-        "Rex Orange County"
+        "Drake"
       ]
     },
     {
-      "title": "Otis",
+      "title": "Nobody",
       "artists": [
-        "Jaÿ-Z"
+        "Avenged Sevenfold"
       ]
     },
     {
-      "title": "Life Is Good (feat. Drake)",
+      "title": "Snooze",
       "artists": [
-        "Future"
+        "SZA"
       ]
     },
     {
-      "title": "It Ain't Safe",
+      "title": "Those Years Are Over",
       "artists": [
-        "Skepta"
+        "The Sha La Das"
       ]
     },
     {
-      "title": "History (feat. James Blake)",
+      "title": "So Good (feat. Kendrick Lamar)",
       "artists": [
-        "Dave"
+        "Jhené Aiko"
       ]
     },
     {
-      "title": "Hey Baby",
+      "title": "I’ll Call You Back",
       "artists": [
-        "Stephen Marley"
+        "Dutchavelli"
       ]
     },
     {
-      "title": "FWA Boss",
+      "title": "My Whole Life",
       "artists": [
-        "SL"
+        "Alina Baraz"
       ]
     },
     {
-      "title": "Alone with You",
+      "title": "Cocktail",
       "artists": [
-        "ARZ"
+        "D-Block Europe"
       ]
     },
     {
-      "title": "Trick My Position",
+      "title": "Godspeed",
       "artists": [
-        "Slim"
+        "Frank Ocean"
       ]
     },
     {
-      "title": "GWOP",
+      "title": "I Loved Another Woman",
       "artists": [
-        "Jay1"
+        "Fleetwood Mac"
       ]
     },
     {
-      "title": "Folded",
+      "title": "I Guess It’s Fuck Me",
       "artists": [
-        "Kehlani"
+        "Drake"
       ]
     },
     {
-      "title": "Runnin",
+      "title": "Metalic Black",
       "artists": [
-        "21 Savage"
+        "Nines"
       ]
     },
     {
-      "title": "My Swisher Sweet, But My Sig Sauer",
+      "title": "Everyday",
       "artists": [
-        "$uicideboy$"
+        "Baseman"
       ]
     },
     {
-      "title": "Defeat You",
+      "title": "BACKBONE",
       "artists": [
-        "N-Dubz"
+        "Notion"
       ]
     },
     {
-      "title": "At Last",
+      "title": "Never Not",
       "artists": [
-        "Etta James"
-      ]
-    },
-    {
-      "title": "Gotta Have It",
-      "artists": [
-        "JAŸ-Z"
-      ]
-    },
-    {
-      "title": "3:15",
-      "artists": [
-        "Bazzi"
+        "Lauv"
       ]
     }
   ]
