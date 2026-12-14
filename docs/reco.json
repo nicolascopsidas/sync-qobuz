@@ -1,167 +1,143 @@
 {
   "title": "Last.fm – Recommandations du jour",
-  "description": "Last.fm (recommandations + voisins) de dascolamenace, mis à jour le 13/12/2026",
+  "description": "Last.fm (recommandations + voisins) de dascolamenace, mis à jour le 14/12/2026",
   "tracklist": [
     {
-      "title": "Man Don't Care",
-      "artists": [
-        "JME"
-      ]
-    },
-    {
-      "title": "New Dior (feat. D-Block Europe)",
-      "artists": [
-        "DigDat"
-      ]
-    },
-    {
-      "title": "For the Night",
-      "artists": [
-        "Pop Smoke"
-      ]
-    },
-    {
-      "title": "Soft Spot",
-      "artists": [
-        "keshi"
-      ]
-    },
-    {
-      "title": "Misty",
-      "artists": [
-        "Ella Fitzgerald"
-      ]
-    },
-    {
-      "title": "Skeezers",
-      "artists": [
-        "A Boogie wit da Hoodie"
-      ]
-    },
-    {
-      "title": "La Perla",
-      "artists": [
-        "ROSALÍA"
-      ]
-    },
-    {
-      "title": "Pass Out",
-      "artists": [
-        "Tinie Tempah"
-      ]
-    },
-    {
-      "title": "Suicidal Thoughts",
-      "artists": [
-        "The Notorious B.I.G."
-      ]
-    },
-    {
-      "title": "Come Back Home",
-      "artists": [
-        "BTS"
-      ]
-    },
-    {
-      "title": "Rottweiler",
-      "artists": [
-        "EsDeeKid"
-      ]
-    },
-    {
-      "title": "Die By The Gun",
-      "artists": [
-        "Bugzy Malone"
-      ]
-    },
-    {
-      "title": "Tuscan Leather",
-      "artists": [
-        "Drake"
-      ]
-    },
-    {
-      "title": "Nobody",
-      "artists": [
-        "Avenged Sevenfold"
-      ]
-    },
-    {
-      "title": "Snooze",
-      "artists": [
-        "SZA"
-      ]
-    },
-    {
-      "title": "Those Years Are Over",
-      "artists": [
-        "The Sha La Das"
-      ]
-    },
-    {
-      "title": "So Good (feat. Kendrick Lamar)",
-      "artists": [
-        "Jhené Aiko"
-      ]
-    },
-    {
-      "title": "I’ll Call You Back",
-      "artists": [
-        "Dutchavelli"
-      ]
-    },
-    {
-      "title": "My Whole Life",
-      "artists": [
-        "Alina Baraz"
-      ]
-    },
-    {
-      "title": "Cocktail",
-      "artists": [
-        "D-Block Europe"
-      ]
-    },
-    {
-      "title": "Godspeed",
-      "artists": [
-        "Frank Ocean"
-      ]
-    },
-    {
-      "title": "I Loved Another Woman",
-      "artists": [
-        "Fleetwood Mac"
-      ]
-    },
-    {
-      "title": "I Guess It’s Fuck Me",
-      "artists": [
-        "Drake"
-      ]
-    },
-    {
-      "title": "Metalic Black",
+      "title": "Flavours",
       "artists": [
         "Nines"
       ]
     },
     {
-      "title": "Everyday",
+      "title": "Blue Lights",
       "artists": [
-        "Baseman"
+        "Jorja Smith"
       ]
     },
     {
-      "title": "BACKBONE",
+      "title": "ocean eyes",
       "artists": [
-        "Notion"
+        "Billie Eilish"
       ]
     },
     {
-      "title": "Never Not",
+      "title": "Wish - Audiomack Trap Symphony Version",
       "artists": [
-        "Lauv"
+        "Trippie Redd"
+      ]
+    },
+    {
+      "title": "My Girl (feat. Red Rat)",
+      "artists": [
+        "Chip"
+      ]
+    },
+    {
+      "title": "Edgware Road (feat. LD)",
+      "artists": [
+        "K-Trap"
+      ]
+    },
+    {
+      "title": "Tears Dry (Original Version)",
+      "artists": [
+        "Amy Winehouse"
+      ]
+    },
+    {
+      "title": "TELEKINESIS (feat. SZA & Future)",
+      "artists": [
+        "Travis Scott"
+      ]
+    },
+    {
+      "title": "Red Alert - Jaxx Radio Mix",
+      "artists": [
+        "Basement Jaxx"
+      ]
+    },
+    {
+      "title": "We're All Alone",
+      "artists": [
+        "Dave"
+      ]
+    },
+    {
+      "title": "SOMEBODY LOVES ME",
+      "artists": [
+        "PARTYNEXTDOOR"
+      ]
+    },
+    {
+      "title": "Fairchild",
+      "artists": [
+        "Dave"
+      ]
+    },
+    {
+      "title": "3 Wheel-ups (feat. Wiley & Giggs)",
+      "artists": [
+        "Kano"
+      ]
+    },
+    {
+      "title": "I Won’t Cry",
+      "artists": [
+        "Remi Wolf"
+      ]
+    },
+    {
+      "title": "Next Up - S4-E27",
+      "artists": [
+        "Strandz"
+      ]
+    },
+    {
+      "title": "Animal Instinct",
+      "artists": [
+        "Skepta"
+      ]
+    },
+    {
+      "title": "Crying In Chanel",
+      "artists": [
+        "D-Block Europe"
+      ]
+    },
+    {
+      "title": "Slow Songs",
+      "artists": [
+        "Giggs"
+      ]
+    },
+    {
+      "title": "Only",
+      "artists": [
+        "Nicki Minaj"
+      ]
+    },
+    {
+      "title": "Gen 5",
+      "artists": [
+        "Drake"
+      ]
+    },
+    {
+      "title": "Stalker Interlude (feat. Cherrie)",
+      "artists": [
+        "Nines"
+      ]
+    },
+    {
+      "title": "Angel Pt. 1 (feat. Jimin of BTS, JVKE & Muni Long)",
+      "artists": [
+        "Kodak Black"
+      ]
+    },
+    {
+      "title": "No Diet",
+      "artists": [
+        "Digga D"
       ]
     }
   ]
