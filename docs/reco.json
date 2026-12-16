@@ -3,141 +3,171 @@
   "description": "Last.fm (recommandations + voisins) de dascolamenace, mis à jour le 16/12/2026",
   "tracklist": [
     {
-      "title": "German",
+      "title": "2 soon",
       "artists": [
-        "EO"
+        "keshi"
       ]
     },
     {
-      "title": "My Only Vice (feat. The Weeknd)",
+      "title": "Meet Her At The Love Parade",
       "artists": [
-        "Justice"
+        "Alfons"
       ]
     },
     {
-      "title": "Heads High",
-      "artists": [
-        "Mr. Vegas"
-      ]
-    },
-    {
-      "title": "Blessings",
-      "artists": [
-        "Stormzy"
-      ]
-    },
-    {
-      "title": "N o C h i l l",
-      "artists": [
-        "PARTYNEXTDOOR"
-      ]
-    },
-    {
-      "title": "21 Questions",
-      "artists": [
-        "50 Cent"
-      ]
-    },
-    {
-      "title": "Situationship 2",
-      "artists": [
-        "Samrecks"
-      ]
-    },
-    {
-      "title": "Outro : Wings - Live",
-      "artists": [
-        "BTS"
-      ]
-    },
-    {
-      "title": "Brilliant Mind",
-      "artists": [
-        "Blanco"
-      ]
-    },
-    {
-      "title": "SHH",
-      "artists": [
-        "Intence"
-      ]
-    },
-    {
-      "title": "One By One",
-      "artists": [
-        "Central Cee"
-      ]
-    },
-    {
-      "title": "Spinnin (feat. Nemzzz) - Segway Remix",
-      "artists": [
-        "ONEFOUR"
-      ]
-    },
-    {
-      "title": "Famous",
-      "artists": [
-        "Kanye West"
-      ]
-    },
-    {
-      "title": "Funky Friday",
-      "artists": [
-        "Dave"
-      ]
-    },
-    {
-      "title": "Every Country (feat. Murkage Dave)",
-      "artists": [
-        "JayKae"
-      ]
-    },
-    {
-      "title": "Smack That",
-      "artists": [
-        "Akon"
-      ]
-    },
-    {
-      "title": "Meet Me Halfway",
-      "artists": [
-        "Black Eyed Peas"
-      ]
-    },
-    {
-      "title": "Time to Pretend",
-      "artists": [
-        "MGMT"
-      ]
-    },
-    {
-      "title": "3 Boys",
-      "artists": [
-        "Omar Apollo"
-      ]
-    },
-    {
-      "title": "Bitter Fuck",
-      "artists": [
-        "Joji"
-      ]
-    },
-    {
-      "title": "Massive",
-      "artists": [
-        "Drake"
-      ]
-    },
-    {
-      "title": "Saddest Day",
+      "title": "Bonifide Love",
       "artists": [
         "Wayne Wonder"
       ]
     },
     {
-      "title": "M a k e I t T o T h e M o r n i n g",
+      "title": "Fresh Home",
       "artists": [
-        "PARTYNEXTDOOR"
+        "Unknown T"
+      ]
+    },
+    {
+      "title": "Champagne Face",
+      "artists": [
+        "$uicideboy$"
+      ]
+    },
+    {
+      "title": "Epilog",
+      "artists": [
+        "Jack DeJohnette"
+      ]
+    },
+    {
+      "title": "Could I Be The One?",
+      "artists": [
+        "Al Green"
+      ]
+    },
+    {
+      "title": "Can You Hear Me? (Ayayaya) (feat. Skepta, JME & Ms D)",
+      "artists": [
+        "Wiley"
+      ]
+    },
+    {
+      "title": "Last Night",
+      "artists": [
+        "Mavado"
+      ]
+    },
+    {
+      "title": "Know Dat",
+      "artists": [
+        "smokedope2016"
+      ]
+    },
+    {
+      "title": "Baltimore",
+      "artists": [
+        "Nina Simone"
+      ]
+    },
+    {
+      "title": "Trust Issues",
+      "artists": [
+        "fakemink archive"
+      ]
+    },
+    {
+      "title": "Take Me to Church",
+      "artists": [
+        "Hozier"
+      ]
+    },
+    {
+      "title": "Baklava",
+      "artists": [
+        "fakemink"
+      ]
+    },
+    {
+      "title": "Four Levels Of Joy",
+      "artists": [
+        "Jack DeJohnette"
+      ]
+    },
+    {
+      "title": "dothatshit!",
+      "artists": [
+        "Playboi Carti"
+      ]
+    },
+    {
+      "title": "Strangers in the Night",
+      "artists": [
+        "Frank Sinatra"
+      ]
+    },
+    {
+      "title": "Look What The Cat Dragged In",
+      "artists": [
+        "Giggs"
+      ]
+    },
+    {
+      "title": "Psychedelic Funk",
+      "artists": [
+        "Chris Travis"
+      ]
+    },
+    {
+      "title": "Lover, You Should've Come Over",
+      "artists": [
+        "Jeff Buckley"
+      ]
+    },
+    {
+      "title": "The Boy Who Played the Harp",
+      "artists": [
+        "Dave"
+      ]
+    },
+    {
+      "title": "I NEED U",
+      "artists": [
+        "BTS"
+      ]
+    },
+    {
+      "title": "Daily Duppy (feat. GRM Daily)",
+      "artists": [
+        "Central Cee"
+      ]
+    },
+    {
+      "title": "TIMES",
+      "artists": [
+        "Steel Banglez"
+      ]
+    },
+    {
+      "title": "Send In The Clowns",
+      "artists": [
+        "Pat Martino"
+      ]
+    },
+    {
+      "title": "One Pop",
+      "artists": [
+        "Glizz"
+      ]
+    },
+    {
+      "title": "You Know Me",
+      "artists": [
+        "Skepta"
+      ]
+    },
+    {
+      "title": "National Treasures",
+      "artists": [
+        "Drake"
       ]
     }
   ]
