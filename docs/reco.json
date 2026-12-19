@@ -1,149 +1,191 @@
 {
   "title": "Last.fm – Recommandations du jour",
-  "description": "Last.fm (recommandations + voisins) de dascolamenace, mis à jour le 18/12/2026",
+  "description": "Last.fm (recommandations + voisins) de dascolamenace, mis à jour le 19/12/2026",
   "tracklist": [
     {
-      "title": "Wouldn't Get Far",
+      "title": "Relax, Take It Easy",
       "artists": [
-        "The Game"
+        "Mika"
       ]
     },
     {
-      "title": "96 Fuckries",
+      "title": "Dancing Girl",
       "artists": [
-        "JME"
+        "Terry Callier"
       ]
     },
     {
-      "title": "See You Again (feat. Kali Uchis)",
+      "title": "Bunce Road Blues (with Future & Tems)",
       "artists": [
-        "Tyler, The Creator"
+        "J. Cole"
       ]
     },
     {
-      "title": "candy reign (!)",
-      "artists": [
-        "Jim Legxacy"
-      ]
-    },
-    {
-      "title": "Vent de l'est",
-      "artists": [
-        "Laylow"
-      ]
-    },
-    {
-      "title": "WITHOUT YOU",
-      "artists": [
-        "The Kid LAROI"
-      ]
-    },
-    {
-      "title": "Kill You",
+      "title": "Crack a Bottle",
       "artists": [
         "Eminem"
       ]
     },
     {
-      "title": "Song Cry",
+      "title": "issues of trust",
       "artists": [
-        "JAŸ-Z"
+        "Jim Legxacy"
       ]
     },
     {
-      "title": "Glow In The Dark",
+      "title": "Mr Pot Scraper",
       "artists": [
-        "Skepta"
+        "Bossman Dlow"
       ]
     },
     {
-      "title": "10% (feat. Kali Uchis)",
+      "title": "Truth Is (feat. Roddy Ricch)",
       "artists": [
-        "KAYTRANADA"
+        "Mustard"
       ]
     },
     {
-      "title": "BAVETTES",
-      "artists": [
-        "Westside Gunn"
-      ]
-    },
-    {
-      "title": "MW2",
-      "artists": [
-        "Freeze Corleone"
-      ]
-    },
-    {
-      "title": "Loin des hommes",
+      "title": "Sur Paname",
       "artists": [
         "PNL"
       ]
     },
     {
-      "title": "Insomnie",
+      "title": "What You Want",
       "artists": [
-        "Jazzy Bazz"
+        "Angèle"
       ]
     },
     {
-      "title": "Diddy Bop",
+      "title": "Scratched",
       "artists": [
-        "Drakeo The Ruler"
+        "Etienne de Crécy"
       ]
     },
     {
-      "title": "Swish",
+      "title": "Fille à Papa",
       "artists": [
-        "Laylow"
+        "Vacra"
       ]
     },
     {
-      "title": "Make Something Up",
+      "title": "P's And Q's",
+      "artists": [
+        "Kano"
+      ]
+    },
+    {
+      "title": "Autotune",
+      "artists": [
+        "Damso"
+      ]
+    },
+    {
+      "title": "Without Me",
+      "artists": [
+        "Eminem"
+      ]
+    },
+    {
+      "title": "Smoke Break-Dance - feat. JID",
+      "artists": [
+        "Mick Jenkins"
+      ]
+    },
+    {
+      "title": "Demons",
+      "artists": [
+        "A$AP Rocky"
+      ]
+    },
+    {
+      "title": "Foot Forward",
       "artists": [
         "James Blake"
       ]
     },
     {
-      "title": "Ce soir ne sors pas",
+      "title": "47",
       "artists": [
-        "Lacrim"
+        "Steel Banglez"
       ]
     },
     {
-      "title": "He Can Only Hold Her",
+      "title": "SELECT",
       "artists": [
-        "Amy Winehouse"
+        "Gazo"
       ]
     },
     {
-      "title": "KYLL",
+      "title": "Personal Jesus - Single Version",
       "artists": [
-        "Médine"
+        "Depeche Mode"
       ]
     },
     {
-      "title": "Smokin Out The Window",
+      "title": "i'm yours",
       "artists": [
-        "Bruno Mars, Anderson .Paak & Silk Sonic"
+        "Isabel LaRosa"
       ]
     },
     {
-      "title": "Polybag",
+      "title": "Days Go By",
       "artists": [
-        "Ethismos"
+        "Anderson .Paak"
       ]
     },
     {
-      "title": "Albiceleste",
+      "title": "I Spy",
       "artists": [
-        "Jazzy Bazz"
+        "Skepta"
       ]
     },
     {
-      "title": "Integrity",
+      "title": "Rest of Your Life",
       "artists": [
-        "JME"
+        "James Blake"
+      ]
+    },
+    {
+      "title": "Under The Influence",
+      "artists": [
+        "Eminem"
+      ]
+    },
+    {
+      "title": "Shavkat",
+      "artists": [
+        "Freeze Corleone"
+      ]
+    },
+    {
+      "title": "Lazarus (feat. Boj)",
+      "artists": [
+        "Dave"
+      ]
+    },
+    {
+      "title": "Prêt à Partir (feat. Ninho)",
+      "artists": [
+        "SCH"
+      ]
+    },
+    {
+      "title": "I'd Love to Change the World - 2004 Remaster",
+      "artists": [
+        "Ten Years After"
+      ]
+    },
+    {
+      "title": "Indecision",
+      "artists": [
+        "XXXTENTACION"
+      ]
+    },
+    {
+      "title": "naked freestyle",
+      "artists": [
+        "Baby Keem"
       ]
     }
   ]
