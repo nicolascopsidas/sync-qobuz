@@ -1,161 +1,149 @@
 {
   "title": "Last.fm – Recommandations du jour",
-  "description": "Last.fm (recommandations + voisins) de dascolamenace, mis à jour le 22/12/2026",
+  "description": "Last.fm (recommandations + voisins) de dascolamenace, mis à jour le 23/12/2026",
   "tracklist": [
     {
-      "title": "Alpha",
-      "artists": [
-        "Damso"
-      ]
-    },
-    {
-      "title": "System (feat. WizKid)",
-      "artists": [
-        "Dave"
-      ]
-    },
-    {
-      "title": "Can't Stop Dancin'",
-      "artists": [
-        "Becky G"
-      ]
-    },
-    {
-      "title": "I Know",
-      "artists": [
-        "Polo G"
-      ]
-    },
-    {
-      "title": "Freeze Raël",
-      "artists": [
-        "Freeze Corleone"
-      ]
-    },
-    {
-      "title": "No Lie",
-      "artists": [
-        "Sean Paul"
-      ]
-    },
-    {
-      "title": "Mr. Brightside",
-      "artists": [
-        "The Killers"
-      ]
-    },
-    {
-      "title": "Good Time (feat. Burna Boy)",
-      "artists": [
-        "J Hus"
-      ]
-    },
-    {
-      "title": "Do You Want to Build a Snowman? - From \"Frozen\"/Soundtrack Version",
-      "artists": [
-        "Kristen Bell"
-      ]
-    },
-    {
-      "title": "Castles",
-      "artists": [
-        "Skepta"
-      ]
-    },
-    {
-      "title": "Daily Duppy",
-      "artists": [
-        "Meekz"
-      ]
-    },
-    {
-      "title": "Ass Like That",
-      "artists": [
-        "Eminem"
-      ]
-    },
-    {
-      "title": "Emotionally Scarred",
-      "artists": [
-        "Lil Baby"
-      ]
-    },
-    {
-      "title": "Δ. Dieu ne ment jamais",
-      "artists": [
-        "Damso"
-      ]
-    },
-    {
-      "title": "Love & War",
-      "artists": [
-        "Kodak Black"
-      ]
-    },
-    {
-      "title": "Cali Man",
-      "artists": [
-        "EsDeeKid"
-      ]
-    },
-    {
-      "title": "Fight For Your Right",
-      "artists": [
-        "J Hus"
-      ]
-    },
-    {
-      "title": "Feet Don't Fail Me Now",
-      "artists": [
-        "Joy Crookes"
-      ]
-    },
-    {
-      "title": "Criminal",
-      "artists": [
-        "Eminem"
-      ]
-    },
-    {
-      "title": "MIA",
-      "artists": [
-        "Bad Bunny"
-      ]
-    },
-    {
-      "title": "Solid (feat. Drake)",
-      "artists": [
-        "Young Stoner Life"
-      ]
-    },
-    {
-      "title": "Redrum",
-      "artists": [
-        "Skepta"
-      ]
-    },
-    {
-      "title": "R9R-LINE (feat. Damso)",
+      "title": "DEHORS DANS LA NIGHT",
       "artists": [
         "Laylow"
       ]
     },
     {
-      "title": "Disaster (feat. J Hus)",
+      "title": "OPEN UP",
       "artists": [
-        "Dave"
+        "Daniel Caesar"
       ]
     },
     {
-      "title": "Baianá",
+      "title": "Floods",
       "artists": [
-        "Nia Archives"
+        "Pantera"
       ]
     },
     {
-      "title": "Grind With Me",
+      "title": "22",
       "artists": [
-        "Pretty Ricky"
+        "S-Crew"
+      ]
+    },
+    {
+      "title": "Baby Boy",
+      "artists": [
+        "pre kai ro"
+      ]
+    },
+    {
+      "title": "BONNIE",
+      "artists": [
+        "Gims"
+      ]
+    },
+    {
+      "title": "SPOTLIGHTS",
+      "artists": [
+        "Josman"
+      ]
+    },
+    {
+      "title": "I'm Not Them",
+      "artists": [
+        "Them & I"
+      ]
+    },
+    {
+      "title": "Redemption",
+      "artists": [
+        "Ghetts"
+      ]
+    },
+    {
+      "title": "Oh Please",
+      "artists": [
+        "SL"
+      ]
+    },
+    {
+      "title": "bad idea right?",
+      "artists": [
+        "Olivia Rodrigo"
+      ]
+    },
+    {
+      "title": "Sea Sex And Sun",
+      "artists": [
+        "Serge Gainsbourg"
+      ]
+    },
+    {
+      "title": "Georgetown",
+      "artists": [
+        "Loyle Carner"
+      ]
+    },
+    {
+      "title": "Under The Influence",
+      "artists": [
+        "Snoh Aalegra"
+      ]
+    },
+    {
+      "title": "LA MuDANZA",
+      "artists": [
+        "Bad Bunny"
+      ]
+    },
+    {
+      "title": "Empty",
+      "artists": [
+        "Juice WRLD"
+      ]
+    },
+    {
+      "title": "Ocho Rios",
+      "artists": [
+        "Daniel Caesar"
+      ]
+    },
+    {
+      "title": "(Intro) It Gets Worse",
+      "artists": [
+        "Mike"
+      ]
+    },
+    {
+      "title": "FIRE BURNIN' THRU THE RAIN",
+      "artists": [
+        "DAMEDAME*"
+      ]
+    },
+    {
+      "title": "Je suis ton ami",
+      "artists": [
+        "Charlelie Couture"
+      ]
+    },
+    {
+      "title": "Solar Mass",
+      "artists": [
+        "Rhyaene"
+      ]
+    },
+    {
+      "title": "my girl",
+      "artists": [
+        "Isabel LaRosa"
+      ]
+    },
+    {
+      "title": "Girl Like Me (feat. H.E.R.)",
+      "artists": [
+        "Jazmine Sullivan"
+      ]
+    },
+    {
+      "title": "Lite Weight (feat. The Free Nationals United Fellowship Choir)",
+      "artists": [
+        "Anderson .Paak"
       ]
     }
   ]
