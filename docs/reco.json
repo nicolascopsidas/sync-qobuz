@@ -1,137 +1,221 @@
 {
   "title": "Last.fm – Recommandations du jour",
-  "description": "Last.fm (recommandations + voisins) de dascolamenace, mis à jour le 24/12/2026",
+  "description": "Last.fm (recommandations + voisins) de dascolamenace, mis à jour le 25/12/2026",
   "tracklist": [
     {
-      "title": "Purple Heart",
+      "title": "Tamale",
       "artists": [
-        "Dave"
+        "Tyler, The Creator"
       ]
     },
     {
-      "title": "Outro",
+      "title": "Blinded By Your Grace, Pt. 2 (feat. MNEK)",
       "artists": [
-        "Skrapz"
+        "Stormzy"
       ]
     },
     {
-      "title": "Woah",
+      "title": "Self Control",
       "artists": [
-        "Lil Baby"
+        "YoungBoy Never Broke Again"
       ]
     },
     {
-      "title": "Cinderella (feat. Ty Dolla $ign)",
+      "title": "Nice (feat. Blxst)",
       "artists": [
-        "Mac Miller"
+        "Young T & Bugsey"
       ]
     },
     {
-      "title": "Energy (Stay Far Away)",
+      "title": "TODAY",
       "artists": [
-        "Skepta"
+        "Nemzzz"
       ]
     },
     {
-      "title": "Highly Blessed (feat. Skrapz and Wretch 32)",
+      "title": "Charmed",
       "artists": [
-        "Nines"
+        "Σtella"
       ]
     },
     {
-      "title": "No Flockin'",
+      "title": "Mona Lisa",
       "artists": [
-        "Kodak Black"
+        "Nat King Cole"
+      ]
+    },
+    {
+      "title": "Chang",
+      "artists": [
+        "PNL"
+      ]
+    },
+    {
+      "title": "This Luv",
+      "artists": [
+        "Donell Jones"
+      ]
+    },
+    {
+      "title": "PDM",
+      "artists": [
+        "Freeze Corleone"
+      ]
+    },
+    {
+      "title": "Brazilian Groove (EWF)",
+      "artists": [
+        "Jay Dee"
+      ]
+    },
+    {
+      "title": "In Our Prime",
+      "artists": [
+        "The Black Keys"
+      ]
+    },
+    {
+      "title": "Open Page",
+      "artists": [
+        "Lenzman"
+      ]
+    },
+    {
+      "title": "NO BLAME",
+      "artists": [
+        "Baby Keem"
+      ]
+    },
+    {
+      "title": "Confetti",
+      "artists": [
+        "Big K.R.I.T."
+      ]
+    },
+    {
+      "title": "DD.013",
+      "artists": [
+        "J Dilla"
+      ]
+    },
+    {
+      "title": "Djama kaissoumou",
+      "artists": [
+        "Oumou Sangare"
+      ]
+    },
+    {
+      "title": "Without a Doubt",
+      "artists": [
+        "The Roots"
       ]
     },
     {
       "title": "Daily Duppy",
       "artists": [
-        "Knucks"
+        "wewantwraiths"
       ]
     },
     {
-      "title": "Richard Millie Plain",
+      "title": "Soza",
+      "artists": [
+        "Tiakola"
+      ]
+    },
+    {
+      "title": "One More Night (feat. Wretch 32, WSTRN & Kamille)",
+      "artists": [
+        "GRM Daily"
+      ]
+    },
+    {
+      "title": "Timeless (feat. DJ SPINKING)",
+      "artists": [
+        "A Boogie wit da Hoodie"
+      ]
+    },
+    {
+      "title": "VOGUE (feat. Tame Impala & FKA twigs)",
+      "artists": [
+        "Don Toliver, Tame Impala, FKA twigs"
+      ]
+    },
+    {
+      "title": "Justin Scott",
+      "artists": [
+        "Big K.R.I.T."
+      ]
+    },
+    {
+      "title": "ATM",
+      "artists": [
+        "Don Toliver"
+      ]
+    },
+    {
+      "title": "Go! (feat. Karen O)",
+      "artists": [
+        "Santigold"
+      ]
+    },
+    {
+      "title": "Dead and Gone",
+      "artists": [
+        "The Black Keys"
+      ]
+    },
+    {
+      "title": "Kiss It Off Me",
+      "artists": [
+        "Cigarettes After Sex"
+      ]
+    },
+    {
+      "title": "The Field (feat. The Durutti Column, Tariq Al-Sabir, Caroline Polachek & Daniel Caesar)",
+      "artists": [
+        "Blood Orange"
+      ]
+    },
+    {
+      "title": "Shake It Down",
+      "artists": [
+        "Jay Dee"
+      ]
+    },
+    {
+      "title": "Nimbasa CORE",
+      "artists": [
+        "pLasterbrain"
+      ]
+    },
+    {
+      "title": "neck on a yacht",
       "artists": [
         "Gunna"
       ]
     },
     {
-      "title": "Make Them Remember",
+      "title": "Jackie Down The Line",
+      "artists": [
+        "Fontaines D.C."
+      ]
+    },
+    {
+      "title": "0 To 100 / The Catch Up",
       "artists": [
         "Drake"
       ]
     },
     {
-      "title": "03'",
+      "title": "Climax (Girl Shit) (Instrumental)",
       "artists": [
-        "Sainté"
+        "Slum Village"
       ]
     },
     {
-      "title": "Jungle",
+      "title": "Intro",
       "artists": [
-        "A Boogie wit da Hoodie"
-      ]
-    },
-    {
-      "title": "Top Gone (with Lunay)",
-      "artists": [
-        "Lil Mosey"
-      ]
-    },
-    {
-      "title": "4 Of Us",
-      "artists": [
-        "Clavish"
-      ]
-    },
-    {
-      "title": "Janice STFU",
-      "artists": [
-        "Drake"
-      ]
-    },
-    {
-      "title": "Look Back At It",
-      "artists": [
-        "A Boogie wit da Hoodie"
-      ]
-    },
-    {
-      "title": "Freak Hoe",
-      "artists": [
-        "Future"
-      ]
-    },
-    {
-      "title": "Test Me",
-      "artists": [
-        "JME"
-      ]
-    },
-    {
-      "title": "Going Bad (feat. Drake)",
-      "artists": [
-        "Meek Mill"
-      ]
-    },
-    {
-      "title": "Life Sentence",
-      "artists": [
-        "J. Cole"
-      ]
-    },
-    {
-      "title": "Purple Rain",
-      "artists": [
-        "Potter Payper"
-      ]
-    },
-    {
-      "title": "Whole Summer",
-      "artists": [
-        "D-Block Europe"
+        "Alan Braxe & Fred Falke"
       ]
     }
   ]
