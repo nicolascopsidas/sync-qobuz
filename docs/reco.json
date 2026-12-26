@@ -1,221 +1,191 @@
 {
   "title": "Last.fm – Recommandations du jour",
-  "description": "Last.fm (recommandations + voisins) de dascolamenace, mis à jour le 25/12/2026",
+  "description": "Last.fm (recommandations + voisins) de dascolamenace, mis à jour le 26/12/2026",
   "tracklist": [
     {
-      "title": "Tamale",
+      "title": "Lotus",
       "artists": [
-        "Tyler, The Creator"
+        "Little Simz"
       ]
     },
     {
-      "title": "Blinded By Your Grace, Pt. 2 (feat. MNEK)",
-      "artists": [
-        "Stormzy"
-      ]
-    },
-    {
-      "title": "Self Control",
-      "artists": [
-        "YoungBoy Never Broke Again"
-      ]
-    },
-    {
-      "title": "Nice (feat. Blxst)",
-      "artists": [
-        "Young T & Bugsey"
-      ]
-    },
-    {
-      "title": "TODAY",
-      "artists": [
-        "Nemzzz"
-      ]
-    },
-    {
-      "title": "Charmed",
-      "artists": [
-        "Σtella"
-      ]
-    },
-    {
-      "title": "Mona Lisa",
-      "artists": [
-        "Nat King Cole"
-      ]
-    },
-    {
-      "title": "Chang",
-      "artists": [
-        "PNL"
-      ]
-    },
-    {
-      "title": "This Luv",
-      "artists": [
-        "Donell Jones"
-      ]
-    },
-    {
-      "title": "PDM",
-      "artists": [
-        "Freeze Corleone"
-      ]
-    },
-    {
-      "title": "Brazilian Groove (EWF)",
-      "artists": [
-        "Jay Dee"
-      ]
-    },
-    {
-      "title": "In Our Prime",
-      "artists": [
-        "The Black Keys"
-      ]
-    },
-    {
-      "title": "Open Page",
-      "artists": [
-        "Lenzman"
-      ]
-    },
-    {
-      "title": "NO BLAME",
-      "artists": [
-        "Baby Keem"
-      ]
-    },
-    {
-      "title": "Confetti",
-      "artists": [
-        "Big K.R.I.T."
-      ]
-    },
-    {
-      "title": "DD.013",
-      "artists": [
-        "J Dilla"
-      ]
-    },
-    {
-      "title": "Djama kaissoumou",
-      "artists": [
-        "Oumou Sangare"
-      ]
-    },
-    {
-      "title": "Without a Doubt",
-      "artists": [
-        "The Roots"
-      ]
-    },
-    {
-      "title": "Daily Duppy",
-      "artists": [
-        "wewantwraiths"
-      ]
-    },
-    {
-      "title": "Soza",
-      "artists": [
-        "Tiakola"
-      ]
-    },
-    {
-      "title": "One More Night (feat. Wretch 32, WSTRN & Kamille)",
-      "artists": [
-        "GRM Daily"
-      ]
-    },
-    {
-      "title": "Timeless (feat. DJ SPINKING)",
-      "artists": [
-        "A Boogie wit da Hoodie"
-      ]
-    },
-    {
-      "title": "VOGUE (feat. Tame Impala & FKA twigs)",
-      "artists": [
-        "Don Toliver, Tame Impala, FKA twigs"
-      ]
-    },
-    {
-      "title": "Justin Scott",
-      "artists": [
-        "Big K.R.I.T."
-      ]
-    },
-    {
-      "title": "ATM",
-      "artists": [
-        "Don Toliver"
-      ]
-    },
-    {
-      "title": "Go! (feat. Karen O)",
-      "artists": [
-        "Santigold"
-      ]
-    },
-    {
-      "title": "Dead and Gone",
-      "artists": [
-        "The Black Keys"
-      ]
-    },
-    {
-      "title": "Kiss It Off Me",
-      "artists": [
-        "Cigarettes After Sex"
-      ]
-    },
-    {
-      "title": "The Field (feat. The Durutti Column, Tariq Al-Sabir, Caroline Polachek & Daniel Caesar)",
-      "artists": [
-        "Blood Orange"
-      ]
-    },
-    {
-      "title": "Shake It Down",
-      "artists": [
-        "Jay Dee"
-      ]
-    },
-    {
-      "title": "Nimbasa CORE",
-      "artists": [
-        "pLasterbrain"
-      ]
-    },
-    {
-      "title": "neck on a yacht",
-      "artists": [
-        "Gunna"
-      ]
-    },
-    {
-      "title": "Jackie Down The Line",
-      "artists": [
-        "Fontaines D.C."
-      ]
-    },
-    {
-      "title": "0 To 100 / The Catch Up",
+      "title": "GIMME A HUG",
       "artists": [
         "Drake"
       ]
     },
     {
-      "title": "Climax (Girl Shit) (Instrumental)",
+      "title": "Starz",
       "artists": [
-        "Slum Village"
+        "Jaylib"
       ]
     },
     {
-      "title": "Intro",
+      "title": "Circles",
       "artists": [
-        "Alan Braxe & Fred Falke"
+        "Mac Miller"
+      ]
+    },
+    {
+      "title": "Bravo",
+      "artists": [
+        "The Internet"
+      ]
+    },
+    {
+      "title": "Bear",
+      "artists": [
+        "Rock Burwell"
+      ]
+    },
+    {
+      "title": "Something to Rap About (feat. Tyler, The Creator)",
+      "artists": [
+        "Freddie Gibbs"
+      ]
+    },
+    {
+      "title": "Àṣẹ",
+      "artists": [
+        "Jill Scott"
+      ]
+    },
+    {
+      "title": "Blanka",
+      "artists": [
+        "PNL"
+      ]
+    },
+    {
+      "title": "Le crime paie",
+      "artists": [
+        "Lunatic"
+      ]
+    },
+    {
+      "title": "locket",
+      "artists": [
+        "Audrey Nuna"
+      ]
+    },
+    {
+      "title": "Hit My Head All Day",
+      "artists": [
+        "Dry Cleaning"
+      ]
+    },
+    {
+      "title": "You & I (Nobody in the World)",
+      "artists": [
+        "John Legend"
+      ]
+    },
+    {
+      "title": "Down the Line (It Takes a Number)",
+      "artists": [
+        "Romare"
+      ]
+    },
+    {
+      "title": "Dog Shelter",
+      "artists": [
+        "Burial"
+      ]
+    },
+    {
+      "title": "Death of a Party (2012 Remaster)",
+      "artists": [
+        "Blur"
+      ]
+    },
+    {
+      "title": "Voodoo In My Blood",
+      "artists": [
+        "Massive Attack, Young Fathers"
+      ]
+    },
+    {
+      "title": "Hardly Wait (4-Track Demo Version)",
+      "artists": [
+        "PJ Harvey"
+      ]
+    },
+    {
+      "title": "Centerstage",
+      "artists": [
+        "Don Toliver"
+      ]
+    },
+    {
+      "title": "Pangor (swalalala)",
+      "artists": [
+        "Djaksparo"
+      ]
+    },
+    {
+      "title": "One Blood Under W (Feat. Masta Killa & Junior Reid)",
+      "artists": [
+        "Wu-Tang Clan"
+      ]
+    },
+    {
+      "title": "BULLFROG",
+      "artists": [
+        "Doechii"
+      ]
+    },
+    {
+      "title": "Poison Tree",
+      "artists": [
+        "Grouper"
+      ]
+    },
+    {
+      "title": "AHH YEA",
+      "artists": [
+        "Playboi Carti"
+      ]
+    },
+    {
+      "title": "Inertia Creeps",
+      "artists": [
+        "Massive Attack"
+      ]
+    },
+    {
+      "title": "P",
+      "artists": [
+        "JME"
+      ]
+    },
+    {
+      "title": "Tongue",
+      "artists": [
+        "Fontaines D.C."
+      ]
+    },
+    {
+      "title": "CRG (feat. Dave)",
+      "artists": [
+        "Central Cee"
+      ]
+    },
+    {
+      "title": "So Easy (To Fall In Love)",
+      "artists": [
+        "Olivia Dean"
+      ]
+    },
+    {
+      "title": "Escape",
+      "artists": [
+        "Nemzzz"
+      ]
+    },
+    {
+      "title": "Ether",
+      "artists": [
+        "Nas"
       ]
     }
   ]
