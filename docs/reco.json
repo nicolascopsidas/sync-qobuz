@@ -1,191 +1,209 @@
 {
   "title": "Last.fm – Recommandations du jour",
-  "description": "Last.fm (recommandations + voisins) de dascolamenace, mis à jour le 26/12/2026",
+  "description": "Last.fm (recommandations + voisins) de dascolamenace, mis à jour le 27/12/2026",
   "tracklist": [
     {
-      "title": "Lotus",
+      "title": "Monstres",
       "artists": [
-        "Little Simz"
+        "Zamdane"
       ]
     },
     {
-      "title": "GIMME A HUG",
+      "title": "Leavin' Trunk",
       "artists": [
-        "Drake"
+        "The Black Keys"
       ]
     },
     {
-      "title": "Starz",
+      "title": "Incredible Sauce (feat. Dave)",
       "artists": [
-        "Jaylib"
+        "Giggs"
       ]
     },
     {
-      "title": "Circles",
+      "title": "Dear April (Side A - Acoustic)",
       "artists": [
-        "Mac Miller"
+        "Frank Ocean"
       ]
     },
     {
-      "title": "Bravo",
+      "title": "Omo",
       "artists": [
-        "The Internet"
+        "Burna Boy"
       ]
     },
     {
-      "title": "Bear",
-      "artists": [
-        "Rock Burwell"
-      ]
-    },
-    {
-      "title": "Something to Rap About (feat. Tyler, The Creator)",
-      "artists": [
-        "Freddie Gibbs"
-      ]
-    },
-    {
-      "title": "Àṣẹ",
-      "artists": [
-        "Jill Scott"
-      ]
-    },
-    {
-      "title": "Blanka",
-      "artists": [
-        "PNL"
-      ]
-    },
-    {
-      "title": "Le crime paie",
-      "artists": [
-        "Lunatic"
-      ]
-    },
-    {
-      "title": "locket",
-      "artists": [
-        "Audrey Nuna"
-      ]
-    },
-    {
-      "title": "Hit My Head All Day",
-      "artists": [
-        "Dry Cleaning"
-      ]
-    },
-    {
-      "title": "You & I (Nobody in the World)",
-      "artists": [
-        "John Legend"
-      ]
-    },
-    {
-      "title": "Down the Line (It Takes a Number)",
-      "artists": [
-        "Romare"
-      ]
-    },
-    {
-      "title": "Dog Shelter",
-      "artists": [
-        "Burial"
-      ]
-    },
-    {
-      "title": "Death of a Party (2012 Remaster)",
-      "artists": [
-        "Blur"
-      ]
-    },
-    {
-      "title": "Voodoo In My Blood",
-      "artists": [
-        "Massive Attack, Young Fathers"
-      ]
-    },
-    {
-      "title": "Hardly Wait (4-Track Demo Version)",
-      "artists": [
-        "PJ Harvey"
-      ]
-    },
-    {
-      "title": "Centerstage",
-      "artists": [
-        "Don Toliver"
-      ]
-    },
-    {
-      "title": "Pangor (swalalala)",
-      "artists": [
-        "Djaksparo"
-      ]
-    },
-    {
-      "title": "One Blood Under W (Feat. Masta Killa & Junior Reid)",
-      "artists": [
-        "Wu-Tang Clan"
-      ]
-    },
-    {
-      "title": "BULLFROG",
-      "artists": [
-        "Doechii"
-      ]
-    },
-    {
-      "title": "Poison Tree",
-      "artists": [
-        "Grouper"
-      ]
-    },
-    {
-      "title": "AHH YEA",
+      "title": "Foreign",
       "artists": [
         "Playboi Carti"
       ]
     },
     {
-      "title": "Inertia Creeps",
+      "title": "A LOT TO LOSE",
       "artists": [
-        "Massive Attack"
+        "24kGoldn"
       ]
     },
     {
-      "title": "P",
+      "title": "Bring Me to Life",
       "artists": [
-        "JME"
+        "Evanescence"
       ]
     },
     {
-      "title": "Tongue",
+      "title": "Mon soleil",
+      "artists": [
+        "Princess' Lover"
+      ]
+    },
+    {
+      "title": "Greece",
+      "artists": [
+        "Clavish"
+      ]
+    },
+    {
+      "title": "La pétasse",
+      "artists": [
+        "Aya Nakamura"
+      ]
+    },
+    {
+      "title": "it’s like i’m not even here",
+      "artists": [
+        "MThu"
+      ]
+    },
+    {
+      "title": "Bug",
       "artists": [
         "Fontaines D.C."
       ]
     },
     {
-      "title": "CRG (feat. Dave)",
+      "title": "Jay Dee 32 - Instrumental",
       "artists": [
-        "Central Cee"
+        "J Dilla"
       ]
     },
     {
-      "title": "So Easy (To Fall In Love)",
+      "title": "Pour le meilleur",
       "artists": [
-        "Olivia Dean"
+        "Lylah"
       ]
     },
     {
-      "title": "Escape",
+      "title": "Come Get It",
       "artists": [
-        "Nemzzz"
+        "Jay Dee"
       ]
     },
     {
-      "title": "Ether",
+      "title": "Can't Feel My Face",
       "artists": [
-        "Nas"
+        "The Weeknd"
+      ]
+    },
+    {
+      "title": "Pictures of You",
+      "artists": [
+        "Lenzman"
+      ]
+    },
+    {
+      "title": "Un Brin De Haine",
+      "artists": [
+        "Akhenaton"
+      ]
+    },
+    {
+      "title": "One Beer",
+      "artists": [
+        "MF DOOM"
+      ]
+    },
+    {
+      "title": "Boo Thang",
+      "artists": [
+        "Garyshawn"
+      ]
+    },
+    {
+      "title": "Runnin' - Instrumental",
+      "artists": [
+        "The Pharcyde"
+      ]
+    },
+    {
+      "title": "Helicopter (feat. Iceè Tgm)",
+      "artists": [
+        "J Hus"
+      ]
+    },
+    {
+      "title": "Woo",
+      "artists": [
+        "Rihanna"
+      ]
+    },
+    {
+      "title": "488",
+      "artists": [
+        "Luidji"
+      ]
+    },
+    {
+      "title": "Brain",
+      "artists": [
+        "N*E*R*D"
+      ]
+    },
+    {
+      "title": "Knee Socks",
+      "artists": [
+        "Arctic Monkeys"
+      ]
+    },
+    {
+      "title": "Spiritual",
+      "artists": [
+        "Burna Boy"
+      ]
+    },
+    {
+      "title": "Soldat",
+      "artists": [
+        "Aya Nakamura"
+      ]
+    },
+    {
+      "title": "Green Light (feat. Hardy Caprio, Skrapz & Blade Brown)",
+      "artists": [
+        "GRM Daily"
+      ]
+    },
+    {
+      "title": "Vaudeville Villain",
+      "artists": [
+        "Viktor Vaughn, Mf Doom"
+      ]
+    },
+    {
+      "title": "Tun Up",
+      "artists": [
+        "Kwengface"
+      ]
+    },
+    {
+      "title": "Opportunist",
+      "artists": [
+        "Lil Durk"
+      ]
+    },
+    {
+      "title": "TPL x Fumez The Engineer - Plugged In Freestyle",
+      "artists": [
+        "Fumez the Engineer"
       ]
     }
   ]
