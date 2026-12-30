@@ -1,287 +1,203 @@
 {
   "title": "Last.fm – Recommandations du jour",
-  "description": "Last.fm (recommandations + voisins) de dascolamenace, mis à jour le 29/12/2026",
+  "description": "Last.fm (recommandations + voisins) de dascolamenace, mis à jour le 30/12/2026",
   "tracklist": [
     {
-      "title": "Bach, JS : Well-Tempered Clavier Book 2 : Prelude No.3 in C sharp major BWV872",
+      "title": "Ballade No. 4 in F minor, Op. 52",
       "artists": [
-        "Daniel Barenboim"
+        "Krystian Zimerman"
       ]
     },
     {
-      "title": "Elle & moi",
+      "title": "CPR",
       "artists": [
-        "Max Berlin"
+        "Wet Leg"
       ]
     },
     {
-      "title": "Homerton B",
+      "title": "Intro",
       "artists": [
-        "Unknown T"
+        "Digga D"
       ]
     },
     {
-      "title": "A Universe",
+      "title": "On Top",
       "artists": [
-        "Jill Scott"
+        "The Killers"
       ]
     },
     {
-      "title": "Talkin The Hardest",
+      "title": "Wallfisch: Lamorma",
       "artists": [
-        "Giggs"
+        "Yuja Wang"
       ]
     },
     {
-      "title": "Little Bunny Foo Foo",
-      "artists": [
-        "The Moldy Peaches"
-      ]
-    },
-    {
-      "title": "Wouldn't It Be Nice",
-      "artists": [
-        "The Beach Boys"
-      ]
-    },
-    {
-      "title": "12 Études, Op. 10: No. 3 in E Major \"Tristesse\"",
-      "artists": [
-        "Maurizio Pollini"
-      ]
-    },
-    {
-      "title": "Gift Horse",
-      "artists": [
-        "IDLES"
-      ]
-    },
-    {
-      "title": "100mph Freestyle X2",
-      "artists": [
-        "Clavish"
-      ]
-    },
-    {
-      "title": "Eu Quero Sempre Mais (feat. Pitty) - Versão Acústica",
-      "artists": [
-        "Ira!"
-      ]
-    },
-    {
-      "title": "The Essence",
-      "artists": [
-        "Giggs"
-      ]
-    },
-    {
-      "title": "Strange and Beautiful (I'll Put a Spell on You)",
-      "artists": [
-        "Aqualung"
-      ]
-    },
-    {
-      "title": "Nocturne No. 2 in E-flat, Op. 9 No. 2",
-      "artists": [
-        "Claudio Arrau"
-      ]
-    },
-    {
-      "title": "Hey Ya!",
-      "artists": [
-        "OutKast"
-      ]
-    },
-    {
-      "title": "Bach, JS : Well-Tempered Clavier Book 1 : Prelude No.6 in D minor BWV851",
-      "artists": [
-        "Daniel Barenboim"
-      ]
-    },
-    {
-      "title": "No Caffeine",
-      "artists": [
-        "Marika Hackman"
-      ]
-    },
-    {
-      "title": "Nocturnes, Op. 9: No. 1 in B-Flat Minor",
-      "artists": [
-        "Arthur Rubinstein"
-      ]
-    },
-    {
-      "title": "Party With A Jagaban",
-      "artists": [
-        "Midas the Jagaban"
-      ]
-    },
-    {
-      "title": "Goldberg Variations, BWV 988: Aria",
-      "artists": [
-        "Glenn Gould"
-      ]
-    },
-    {
-      "title": "Fever",
-      "artists": [
-        "The Black Keys"
-      ]
-    },
-    {
-      "title": "Public Figure",
-      "artists": [
-        "Clavish"
-      ]
-    },
-    {
-      "title": "Sibérie",
-      "artists": [
-        "PNL"
-      ]
-    },
-    {
-      "title": "Ständchen, S. 560 (Trans. from Schwanengesang No. 4, D. 957)",
-      "artists": [
-        "Khatia Buniatishvili"
-      ]
-    },
-    {
-      "title": "Timeless",
-      "artists": [
-        "Illa J"
-      ]
-    },
-    {
-      "title": "The Arts and the Hours",
-      "artists": [
-        "Víkingur Ólafsson"
-      ]
-    },
-    {
-      "title": "WHEN SPARKS FLY",
+      "title": "Shame On The Devil",
       "artists": [
         "Vince Staples"
       ]
     },
     {
-      "title": "Chopin: 12 Études, Op. 25: No. 11 in A Minor \"Winter Wind\"",
+      "title": "Maine",
       "artists": [
-        "Maurizio Pollini"
+        "Noah Kahan"
       ]
     },
     {
-      "title": "Ginger (feat. Burna Boy)",
+      "title": "Maladresse",
       "artists": [
-        "Wizkid"
+        "Laylow"
       ]
     },
     {
-      "title": "Mozart: Fantasia in D minor, K. 397",
-      "artists": [
-        "Alfred Brendel"
-      ]
-    },
-    {
-      "title": "Big",
-      "artists": [
-        "Fontaines D.C."
-      ]
-    },
-    {
-      "title": "Etude-fantasie in E-Flat Major, Op. 4, \"Les Vagues\"",
-      "artists": [
-        "Vladimir Horowitz"
-      ]
-    },
-    {
-      "title": "Music Is Better",
-      "artists": [
-        "RÜFÜS DU SOL"
-      ]
-    },
-    {
-      "title": "Werkkk",
-      "artists": [
-        "TisaKorean"
-      ]
-    },
-    {
-      "title": "Until We Meet Again",
-      "artists": [
-        "Hermanos Gutiérrez"
-      ]
-    },
-    {
-      "title": "Bach, JS : Well-Tempered Clavier Book 1 : Prelude No.1 in C major BWV846",
+      "title": "Bach, JS : Well-Tempered Clavier Book 1 : Prelude No.2 in C minor BWV847",
       "artists": [
         "Daniel Barenboim"
       ]
     },
     {
-      "title": "I Want It",
+      "title": "Did It Again",
       "artists": [
-        "Juice WRLD"
+        "Lil Tecca"
       ]
     },
     {
-      "title": "Lookalike",
+      "title": "Reflection",
       "artists": [
-        "Conan Gray"
+        "Víkingur Ólafsson"
       ]
     },
     {
-      "title": "September Song - Bonus Track",
+      "title": "Clair de lune - Nitin Sawhney Version",
       "artists": [
-        "Agnes Obel"
+        "Hélène Grimaud"
       ]
     },
     {
-      "title": "25WAGG3DOU2",
+      "title": "Party Girl",
       "artists": [
-        "Lancey Foux"
+        "Michelle Gurevich"
       ]
     },
     {
-      "title": "Nabokov",
+      "title": "3 Gymnopédies: No. 1, Lent et douloureux",
       "artists": [
-        "Fontaines D.C."
+        "Anne Queffélec"
       ]
     },
     {
-      "title": "Something I Need",
+      "title": "Return Of The Bird Tribes",
       "artists": [
-        "Offset"
+        "Deya Dova"
       ]
     },
     {
-      "title": "Wicked Game",
+      "title": "…And At The Hour Of Death",
       "artists": [
-        "Chris Isaak"
+        "Víkingur Ólafsson"
       ]
     },
     {
-      "title": "L.E.S.",
+      "title": "thank u, next",
       "artists": [
-        "Childish Gambino"
+        "Vitamin String Quartet"
       ]
     },
     {
-      "title": "Sit Down Meal",
+      "title": "Keep Coming Back To You",
       "artists": [
-        "Dry Cleaning"
+        "Vicky Sometani"
       ]
     },
     {
-      "title": "Triste",
+      "title": "Daily Duppy (feat. GRM Daily)",
       "artists": [
-        "Antônio Carlos Jobim"
+        "Fredo"
       ]
     },
     {
-      "title": "Neo Surf",
+      "title": "Mama Saturn",
       "artists": [
-        "GENER8ION, 070 Shake"
+        "Tanerélle"
+      ]
+    },
+    {
+      "title": "Before Today",
+      "artists": [
+        "Everything But the Girl"
+      ]
+    },
+    {
+      "title": "One Thing",
+      "artists": [
+        "Peter and Kerry"
+      ]
+    },
+    {
+      "title": "Dang! (feat. Anderson .Paak)",
+      "artists": [
+        "Mac Miller"
+      ]
+    },
+    {
+      "title": "The End",
+      "artists": [
+        "IDLES"
+      ]
+    },
+    {
+      "title": "HICKORY DICKORY",
+      "artists": [
+        "Chika"
+      ]
+    },
+    {
+      "title": "Cucumber",
+      "artists": [
+        "J Hus"
+      ]
+    },
+    {
+      "title": "All I Wanted",
+      "artists": [
+        "Paramore"
+      ]
+    },
+    {
+      "title": "Bachelorette",
+      "artists": [
+        "Björk"
+      ]
+    },
+    {
+      "title": "Hercules (North Street West 'Late Night Tales' Dub)",
+      "artists": [
+        "Ghetto Priest"
+      ]
+    },
+    {
+      "title": "Horn Trio in E-Flat Major, Op. 40: I. Andante – Poco più animato",
+      "artists": [
+        "Johannes Brahms"
+      ]
+    },
+    {
+      "title": "Todo Homem - Ao Vivo",
+      "artists": [
+        "Zeca Veloso"
+      ]
+    },
+    {
+      "title": "Run It Up (feat. Sleepy Hallow & A Boogie wit da Hoodie)",
+      "artists": [
+        "Sheff G"
+      ]
+    },
+    {
+      "title": "Ecclesia",
+      "artists": [
+        "Elsiane"
       ]
     }
   ]
