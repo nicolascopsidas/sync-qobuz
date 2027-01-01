@@ -1,53 +1,35 @@
 {
   "title": "Last.fm – Recommandations du jour",
-  "description": "Last.fm (recommandations + voisins) de dascolamenace, mis à jour le 31/12/2026",
+  "description": "Last.fm (recommandations + voisins) de dascolamenace, mis à jour le 01/01/2027",
   "tracklist": [
     {
-      "title": "Waltz in C-Sharp Minor, Op. 64 No. 2",
+      "title": "Home",
       "artists": [
-        "Khatia Buniatishvili"
+        "Knucks"
       ]
     },
     {
-      "title": "Peligro",
+      "title": "2k17",
       "artists": [
-        "Giggs"
+        "Digga D"
       ]
     },
     {
-      "title": "Intro",
+      "title": "G Love",
       "artists": [
-        "Unknown T"
+        "Krept & Konan"
       ]
     },
     {
-      "title": "Prelude in G Major",
+      "title": "Tranquility",
       "artists": [
-        "Víkingur Ólafsson"
+        "M Huncho"
       ]
     },
     {
-      "title": "HEAR DAT STYL",
+      "title": "Leon the Professional",
       "artists": [
-        "Unknown T"
-      ]
-    },
-    {
-      "title": "Chopin: Nocturne No. 1 in B-Flat Minor, Op. 9 No. 1",
-      "artists": [
-        "Claudio Arrau"
-      ]
-    },
-    {
-      "title": "Nocturne No. 19 in E Minor, Op. 72 , No. 1",
-      "artists": [
-        "Arthur Rubinstein"
-      ]
-    },
-    {
-      "title": "Time Flies",
-      "artists": [
-        "Unknown T"
+        "Knucks"
       ]
     }
   ]
