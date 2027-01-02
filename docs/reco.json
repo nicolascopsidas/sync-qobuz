@@ -1,35 +1,41 @@
 {
   "title": "Last.fm – Recommandations du jour",
-  "description": "Last.fm (recommandations + voisins) de dascolamenace, mis à jour le 01/01/2027",
+  "description": "Last.fm (recommandations + voisins) de dascolamenace, mis à jour le 02/01/2027",
   "tracklist": [
     {
-      "title": "Home",
+      "title": "My Foolish Heart",
       "artists": [
-        "Knucks"
+        "Bill Evans Trio"
       ]
     },
     {
-      "title": "2k17",
+      "title": "Hustlers Don't Die - Pt. 5",
       "artists": [
-        "Digga D"
+        "Youngs Teflon"
       ]
     },
     {
-      "title": "G Love",
+      "title": "Money Talks (feat. Dave)",
       "artists": [
-        "Krept & Konan"
+        "Fredo"
       ]
     },
     {
-      "title": "Tranquility",
+      "title": "Important",
       "artists": [
         "M Huncho"
       ]
     },
     {
-      "title": "Leon the Professional",
+      "title": "Detour Ahead (Take 2)",
       "artists": [
-        "Knucks"
+        "Bill Evans Trio"
+      ]
+    },
+    {
+      "title": "CRB Check (feat. Not3s)",
+      "artists": [
+        "Chip"
       ]
     }
   ]
